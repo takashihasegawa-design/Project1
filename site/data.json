@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T19:25:00Z",
+    "lastUpdated": "2026-11-29T20:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 401,
+    "updateCount": 402,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -637,7 +637,7 @@
     "金融・アジア太平洋への影響（報道経由・未確認）：Crypto Briefing によると、金融機関の中には取引の確認をファクスに切り替えたところもあった。障害はアジア太平洋地域にも広がり、日本・シンガポール・オーストラリアの業務にも影響したと報じられている。出典は暗号資産系ニュースサイトで、他の報道では確認できていない",
     "外部サービスへの波及（報道経由・未確認）：Microsoft 365 と連携する AI サービスのコネクタ（Anthropic、OpenAI など）でも、障害中にエラーが記録されたとする記事がある。出典は個人ブログ（ecorpit）1 件のみ",
     "アナリストの見方（報道・調査会社の公開ページ経由）：Gartner は 11/13 付の速報レポート「First Take」で、CIO はこの障害を機にレジリエンスを強化し、単一ベンダーへの依存（集中リスク）を減らすべきだとした。別の速報では「従来型のバックアップだけでは次の M365 障害は防げない」とも指摘している（本文は有料のため、タイトル・要旨のみ確認）。Forrester もブログで、ベンダー集中リスクの解消と、ワークロードを他基盤へ移せる設計や調達先の分散を求めた",
-    "Microsoft CEO サティア・ナデラ氏が謝罪（報道経由）：11/18、「影響を受けた人々に大変申し訳ない（extremely sorry）」と述べ、テストの強化とシステム間の分離の強化で防げたはずだと認めた。CNBC のインタビューなどで発言したとされる。発言の場はニューヨークの会合・Ignite・DealBook Summit と報道によって異なる。なお障害の初期には、ナデラ氏らによる偽の謝罪文が SNS で出回ったとの指摘もある"
+    "Microsoft CEO サティア・ナデラ氏が謝罪（報道経由）：11/18、「影響を受けた人々に大変申し訳ない（extremely sorry）」と述べた。CNBC のジム・クレイマー氏のインタビューでは、テストの段階で見つけるべき不具合だったと認めた（NewsBytes）。システム間の分離の強化にも触れたとの報道があるが、単一報道で未確認。AI が診断と修正を速めたとの発言も伝えられている（Tech Buzz、単一報道）。発言の場はニューヨークの会合・Ignite・DealBook Summit と報道によって異なる。なお障害の初期には、ナデラ氏らによる偽の謝罪文が SNS で出回ったとの指摘もある"
   ],
   "actions": [
     {
@@ -1167,6 +1167,11 @@
     {
       "label": "NewsBytes：Nadella、Outlook 障害は防げたと認める",
       "url": "https://www.newsbytesapp.com/news/science/microsoft-could-have-prevented-outlook-outage-satya-nadella-admits/story",
+      "kind": "press"
+    },
+    {
+      "label": "The Tech Buzz：Microsoft CEO、AI が Outlook 障害の修正時間を短縮と発言",
+      "url": "https://techbuzz.ai/articles/microsoft-ceo-ai-cut-outlook-fix-time-after-global-meltdown",
       "kind": "press"
     }
   ],
@@ -2774,6 +2779,10 @@
     {
       "t": "2026-11-29T19:25:00Z",
       "text": "「世界の影響」に、ナデラ CEO の謝罪（11/18、テストと分離の強化で防げたと認めた。発言の場は報道で異なる。報道経由）を追加。最終版 PIR の公開は確認できず"
+    },
+    {
+      "t": "2026-11-29T20:25:00Z",
+      "text": "ナデラ CEO の謝罪の項目を詳しくした（CNBC のジム・クレイマー氏のインタビュー、テストで見つけるべきだったと認めた。分離への言及と AI による修正短縮の発言は単一報道）。最終版 PIR の公開は確認できず"
     }
   ]
 }
