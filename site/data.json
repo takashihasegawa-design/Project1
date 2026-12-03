@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T08:25:00Z",
+    "lastUpdated": "2026-12-03T09:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 486,
+    "updateCount": 487,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -637,7 +637,8 @@
     "金融・アジア太平洋への影響（報道経由・未確認）：Crypto Briefing によると、金融機関の中には取引の確認をファクスに切り替えたところもあった。障害はアジア太平洋地域にも広がり、日本・シンガポール・オーストラリアの業務にも影響したと報じられている。出典は暗号資産系ニュースサイトで、他の報道では確認できていない",
     "外部サービスへの波及（報道経由・未確認）：Microsoft 365 と連携する AI サービスのコネクタ（Anthropic、OpenAI など）でも、障害中にエラーが記録されたとする記事がある。出典は個人ブログ（ecorpit）1 件のみ",
     "アナリストの見方（報道・調査会社の公開ページ経由）：Gartner は 11/13 付の速報レポート「First Take」で、CIO はこの障害を機にレジリエンスを強化し、単一ベンダーへの依存（集中リスク）を減らすべきだとした。別の速報では「従来型のバックアップだけでは次の M365 障害は防げない」とも指摘している（本文は有料のため、タイトル・要旨のみ確認）。Forrester もブログで、ベンダー集中リスクの解消と、ワークロードを他基盤へ移せる設計や調達先の分散を求めた",
-    "Microsoft CEO サティア・ナデラ氏が謝罪（報道経由）：11/18、「影響を受けた人々に大変申し訳ない（extremely sorry）」と述べた。CNBC のジム・クレイマー氏のインタビューでは、テストの段階で見つけるべき不具合だったと認めた（NewsBytes）。システム間の分離の強化にも触れたとの報道があるが、単一報道で未確認。AI が診断と修正を速めたとの発言も伝えられている（Tech Buzz、単一報道）。発言の場はニューヨークの会合・Ignite・DealBook Summit と報道によって異なる。なお障害の初期には、ナデラ氏らによる偽の謝罪文が SNS で出回ったとの指摘もある"
+    "Microsoft CEO サティア・ナデラ氏が謝罪（報道経由）：11/18、「影響を受けた人々に大変申し訳ない（extremely sorry）」と述べた。CNBC のジム・クレイマー氏のインタビューでは、テストの段階で見つけるべき不具合だったと認めた（NewsBytes）。システム間の分離の強化にも触れたとの報道があるが、単一報道で未確認。AI が診断と修正を速めたとの発言も伝えられている（Tech Buzz、単一報道）。発言の場はニューヨークの会合・Ignite・DealBook Summit と報道によって異なる。なお障害の初期には、ナデラ氏らによる偽の謝罪文が SNS で出回ったとの指摘もある",
+    "Microsoft 社内で「Code Red」を宣言（Reuters の報道を各社が引用。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長がメモで「Code Red とは、これがチームの最優先の仕事だということ」と書き、今回の障害を Exchange Online 史上最も顧客への影響が大きかったインシデントと位置づけたと報じられている。報道によると、メモの要点は次のとおり。(1) 緊急の修正が世界全体に行き渡るまで 5〜6 日かかったことを認めた。(2) 検知から世界展開までを 1 時間以内にする目標を掲げ、まだ達成できていないことも認めた。(3) Substrate の幹部チームと毎日会議を開き、週次でも進捗を確認する。Reuters の記事は 11/24 ごろ、メモ自体は 11/20 ごろとする報道があるが、日付は単一の時系列記事によるもので未確認。別の幹部（アマンダ・シルバー氏）のメモが、対応の現場を「戦場の霧（fog of war）」の中にあったと表現したとの報道もある。技術者が約 1 万 1,000 件のメッセージをやり取りしたとする記事（IBTimes Singapore）もあるが、単一報道"
   ],
   "actions": [
     {
@@ -1182,6 +1183,31 @@
     {
       "label": "GadgetReview – Microsoft's Outage Report: Bounced Emails and Silent Security Failures",
       "url": "https://www.gadgetreview.com/?p=432192",
+      "kind": "press"
+    },
+    {
+      "label": "The Daily Beast – Microsoft Declares 'Code Red' After Massive Outage",
+      "url": "https://www.thedailybeast.com/microsoft-declares-code-red-after-massive-365-outage",
+      "kind": "press"
+    },
+    {
+      "label": "Cybernews – Microsoft declares \"Code Red\" after historic outage",
+      "url": "https://cybernews.com/news/microsoft-declares-code-red/",
+      "kind": "press"
+    },
+    {
+      "label": "TweakTown – Microsoft invokes Code Red after global Outlook and Microsoft 365 outage",
+      "url": "https://tweaktown.com/news/114887/microsoft-invokes-code-red-after-global-outlook-and-microsoft-365-outage/index.html",
+      "kind": "press"
+    },
+    {
+      "label": "IBTimes UK – Microsoft Issues 'Code Red' … 'Fog of War'",
+      "url": "https://www.ibtimes.co.uk/microsoft-code-red-november-outage-coordination-failures-1834547",
+      "kind": "press"
+    },
+    {
+      "label": "IBTimes Singapore – Engineers Exchanged 11,000 Messages",
+      "url": "https://www.ibtimes.sg/A000P8X",
       "kind": "press"
     }
   ],
@@ -3129,6 +3155,10 @@
     {
       "t": "2026-12-03T08:25:00Z",
       "text": "定期確認。新しい公式発表・報道なし。内容の変更なし"
+    },
+    {
+      "t": "2026-12-03T09:25:00Z",
+      "text": "新しい公式発表なし。「世界の動き」に、Microsoft 社内の「Code Red」宣言を追加（Reuters の報道を各社が引用、社内メモの原文は未確認）。内容は、ヘンダーソン社長のメモ、修正の展開に 5〜6 日かかったこと、1 時間以内の展開を目標にすること、毎日の幹部会議"
     }
   ]
 }
