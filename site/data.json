@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T06:25:00Z",
+    "lastUpdated": "2026-12-03T07:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 484,
+    "updateCount": 485,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -110,7 +110,7 @@
       "name": "Defender for Office 365",
       "group": "セキュリティ",
       "state": "restored",
-      "note": "Safe Links が URL を検証できない場合がある（報道）"
+      "note": "Safe Links が URL を検証できない場合がある（報道）。GadgetReview によると、配信後に悪性メールを取り除く「ゼロアワー自動消去（ZAP）」も、最新の脅威情報を得られず遅れた可能性がある。そのため一部の有害なメールが受信トレイに長く残ったおそれがあるとするが、具体的な事例は確認されていない（単一報道・原文未確認）"
     },
     {
       "name": "Microsoft Intune",
@@ -3121,6 +3121,10 @@
     {
       "t": "2026-12-03T06:25:00Z",
       "text": "新しい公式発表なし。「原因」の最終版 PIR 項目に、最初の顧客通知まで約 20 分かかったことと、年末までに自動通知を改善する計画を追記（GadgetReview、単一報道・原文未確認）"
+    },
+    {
+      "t": "2026-12-03T07:25:00Z",
+      "text": "新しい公式発表なし。影響サービスの Defender 項目に、ゼロアワー自動消去（ZAP）が遅れた可能性を追記（GadgetReview、単一報道・原文未確認）"
     }
   ]
 }
