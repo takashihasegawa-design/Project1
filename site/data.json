@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T13:25:00Z",
+    "lastUpdated": "2026-12-04T14:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 515,
+    "updateCount": 516,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -600,7 +600,17 @@
     },
     {
       "t": "",
-      "text": "政府共通の業務基盤 GSS（デジタル庁運用、Outlook／Teams を利用）でも支障。古川デジタル大臣が明らかにし、電話・チャット・SMS などで業務を継続",
+      "text": "政府共通の業務基盤 GSS（デジタル庁運用、Outlook／Teams を利用）でも支障。古川デジタル大臣が明らかにし、電話・チャット・SMS などで業務を継続。尾崎正直官房副長官も記者会見で GSS の支障を説明した（nippon.com、報道経由）。職員が紙の書類で業務を続けたとの報道もある",
+      "kind": "press"
+    },
+    {
+      "t": "",
+      "text": "デジタル庁が自らのサイトで、Microsoft の障害によりメールを受信できないなどの問題が起きており、連絡が遅れる場合があると告知した（デジタル庁、公式）",
+      "kind": "official"
+    },
+    {
+      "t": "",
+      "text": "財務省がメールを受信できないと発表したと報じられた（Newsquawk、単一報道・原文未確認）",
       "kind": "press"
     },
     {
@@ -1253,6 +1263,26 @@
     {
       "label": "Network World：最悪の M365 障害を受け、Microsoft が 1 時間での復旧目標を設定（Code Red）",
       "url": "https://www.networkworld.com/article/4253563/microsoft-sets-one-hour-recovery-goal-after-worst-ever-m365-outage-2.html",
+      "kind": "press"
+    },
+    {
+      "label": "デジタル庁：Microsoft の障害によるメール受信の不具合についてのお知らせ（英語版）",
+      "url": "https://www.digital.go.jp/en/press/61be1195-0d24-4020-addd-1d5c0e4013ff",
+      "kind": "official"
+    },
+    {
+      "label": "nippon.com：日本政府も Microsoft の大規模障害の影響（尾崎官房副長官）",
+      "url": "https://www.nippon.com/en/articles/-/57370",
+      "kind": "press"
+    },
+    {
+      "label": "Newsquawk：財務省がメールを受信できないと発表",
+      "url": "https://www.newsquawk.com/headlines/-japans-ministry-of-finance-says-it-cant-receive-emails-due-to-the-microsoft-msft-outage",
+      "kind": "press"
+    },
+    {
+      "label": "TechSpot：Microsoft 365 の障害で日本企業がファクスに逆戻り",
+      "url": "https://techspot.com/news/114556-microsoft-365-outage-sent-japan-back-fax-machines.html",
       "kind": "press"
     }
   ],
@@ -3316,6 +3346,10 @@
     {
       "t": "2026-12-04T13:25:00Z",
       "text": "定期確認。新しい公式発表・報道なし。内容の変更なし"
+    },
+    {
+      "t": "2026-12-04T14:25:00Z",
+      "text": "新しい公式発表なし。「日本の影響」に、デジタル庁のメール受信不具合の告知（公式）、尾崎官房副長官の説明（報道経由）、財務省のメール受信不可（単一報道）を追記。情報源 4 件を追加"
     }
   ]
 }
