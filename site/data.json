@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T22:25:00Z",
+    "lastUpdated": "2026-12-04T23:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 524,
+    "updateCount": 525,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -1304,6 +1304,11 @@
     {
       "label": "ビジネス+IT：Microsoft が「Code Red」宣言、11 月の大規模障害を受けて（日本語）",
       "url": "https://www.sbbit.jp/article/cont1/188752",
+      "kind": "press"
+    },
+    {
+      "label": "NeoTeo：Microsoft 365 障害、最終報告書でわかったこと（11/20 付の最終版 PIR を解説）",
+      "url": "https://www.neoteo.com/en/microsoft-365-outage-what-the-final-report-found",
       "kind": "press"
     }
   ],
@@ -3403,6 +3408,10 @@
     {
       "t": "2026-12-04T22:25:00Z",
       "text": "新しい公式発表なし。Code Red を日本語で報じたビジネス+IT を情報源に追加。内容の変更なし"
+    },
+    {
+      "t": "2026-12-04T23:25:00Z",
+      "text": "新しい公式発表なし。最終版 PIR を解説した NeoTeo の記事を情報源に追加（Teams フェイルオーバーの時刻などは掲載済みの内容と一致）。内容の変更なし"
     }
   ]
 }
