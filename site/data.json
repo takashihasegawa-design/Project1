@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T10:25:00Z",
+    "lastUpdated": "2026-12-05T11:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 536,
+    "updateCount": 537,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -652,6 +652,7 @@
     "競争当局への要望（報道経由）：Global Competition Review の 11/13 の記事によると、業界団体 Open Cloud Coalition が、今回の障害を受けて競争当局に「断固とした措置」を求めた。英国などの議員からも、米国の IT 企業に頼ることへの疑問が出ている。",
     "欧州のデジタル主権の議論（報道経由）：Politico の報道を引いた The Next Web と Euronews によると、障害はダブリンで EU 首脳が AI について会合していた時期と重なった。フィンランドの欧州議会議員アウラ・サッラ氏は、政府調達で欧州の技術を優先すべきだと主張した。欧州デジタル中小企業連合のトッファレッティ氏は、少数の巨大 IT 企業に頼る危険を指摘した。英国では自由民主党のヴィクトリア・コリンズ議員がデジタル主権戦略を求めた。EU や各国政府の正式な政策対応は確認できていない。",
     "マレーシアの政府機関への影響（報道経由・Bernama 11/13）：政府は、各省庁の業務への影響を評価していると発表した。国家サイバーセキュリティ庁（NACSA）は、Outlook、Teams、SharePoint、Copilot、Defender XDR が影響を受けたとしている。",
+    "アジアの政府・企業への影響（報道経由）：シンガポールでは政府技術庁（GovTech）が、政府のメールが使えなくなり Microsoft と復旧に当たっていると説明した。The Standard（香港）によると、Straits Times の調べで DBS、UOB、HSBC、Maybank シンガポールなどの銀行のデジタル窓口にも障害が出た。インドでは IndiGo とエア・インディアでメールに問題が出たが、運航への影響はなかった。フィリピン最高裁も、メールの返信など一部の業務に影響が出たとしている（Hans India ほか）。",
     "Microsoft 社内で「Code Red」を宣言（Reuters の独占報道。11/24 付で BNN Bloomberg、CTV などが転載。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長はスタッフ向けメモで、今回の障害を「Exchange Online 史上最も顧客に影響したインシデント」と呼び、「これほど多くの顧客がこれほど長くメールを使えなかったことはない」と書いた。「Code Red とは、これがチームの最優先の仕事だということ」とも記したと報じられている。報道によるメモの要点は次のとおり。(1) 世界中の障害を 1 時間以内に解決することを目標にする。(2) そのために負荷の制限（ロードシェディング）、地域ごとの通信の分割、復旧手段の高速化など 5 つの作業分野を設ける。(3) 先に出したメモでは、緊急の修正が全リージョンに届くまで 5〜6 日かかったことを認めた。(4) Substrate の幹部チームと毎日会議を開き、週次でも確認する。メモは金曜日に送られたと報じられており、11/20 とする記事がある（日付は未確認）。M365 Core を統括するアマンダ・シルバー副社長（CVP）も、月曜日付の別のメモで、障害中の対応を「戦場の霧（fog of war）」の中にあったと表現したとされる。報道によると、このメモの内容は次のとおり。(1) 対応にあたった技術者は 11 の Teams チャットで 1 万 1,000 件を超えるメッセージをやり取りした。(2) 5 つの作業分野を示した。(3) システムの稼働データの分析に AI エージェントを使う方針を示した。(4) チャールズ・ラマンナ氏の「問題の部品には約 10 年分の『許容された障害』がある」という言葉を引用した。Microsoft は、今回の障害はサイバー攻撃とも AI エージェントとも関係ないとしている（いずれも Reuters 報道経由。The Star など 11/25 の転載でも確認）"
   ],
   "actions": [
@@ -1342,6 +1343,16 @@
     {
       "label": "openDemocracy – Microsoft outage raises questions over UK's critical digital infrastructure",
       "url": "https://www.opendemocracy.net/microsoft-outage-raises-questions-over-uks-critical-digital-infrastructure/",
+      "kind": "press"
+    },
+    {
+      "label": "The Standard (HK) – Microsoft 365 global outage disrupts services across countries",
+      "url": "https://www.thestandard.com.hk/world/article/348449/Microsoft-365-global-outage-disrupts-services-across-74-countries-as-server-failure-crashes-infrastructure",
+      "kind": "press"
+    },
+    {
+      "label": "The Hans India – Microsoft outage hits businesses, airlines and govts worldwide",
+      "url": "https://www.thehansindia.com/business/microsoft-outage-hits-businesses-airlines-and-govts-worldwide-recovery-efforts-on-1141776",
       "kind": "press"
     }
   ],
@@ -3489,6 +3500,10 @@
     {
       "t": "2026-12-05T10:25:00Z",
       "text": "新しい公式発表なし。「世界の影響」にマレーシア政府の影響評価（Bernama）を追加。豪州（公務員約 20 万人のメール停止・約 30 億豪ドルの契約への批判）と英国（閣僚が Microsoft に説明を要求、内閣府に一元的な依存評価なし）の項目を補足（いずれも報道経由）"
+    },
+    {
+      "t": "2026-12-05T11:25:00Z",
+      "text": "新しい公式発表なし。「世界の影響」にアジアの政府・企業への影響を追加（シンガポール GovTech と銀行、インドの航空会社、フィリピン最高裁。報道経由）"
     }
   ]
 }
