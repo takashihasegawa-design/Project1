@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T08:25:00Z",
+    "lastUpdated": "2026-12-05T09:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 534,
+    "updateCount": 535,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -650,6 +650,7 @@
     "Microsoft CEO サティア・ナデラ氏が謝罪（報道経由）：11/18、「影響を受けた人々に大変申し訳ない（extremely sorry）」と述べた。CNBC のジム・クレイマー氏のインタビューでは、テストの段階で見つけるべき不具合だったと認めた（NewsBytes）。システム間の分離の強化にも触れたとの報道があるが、単一報道で未確認。AI が診断と修正を速めたとの発言も伝えられている（Tech Buzz、単一報道）。発言の場はニューヨークの会合・Ignite・DealBook Summit と報道によって異なる。なお障害の初期には、ナデラ氏らによる偽の謝罪文が SNS で出回ったとの指摘もある",
     "欧州の政府機関にも影響（報道経由）：チェコ財務省が「財務省とのメール連絡は現在利用できない」と告知し、他の省庁でもメールの遅延やクラウドへの断続的な接続障害が報告された。ノルウェーでは政府のデジタル化担当機関が Microsoft に連絡し、複数の政府サイトがメールを受信できないと告知した。ドイツのデジタル省は「どこに対してであれ一方的な依存はリスクを伴う」と述べ、デジタル主権の議論に結び付けた。一方、ドイツ鉄道、ルフトハンザ、ベルリン空港は業務への大きな影響はなかったとしている（Anadolu、Euronews ほか）",
     "競争当局への要望（報道経由）：Global Competition Review の 11/13 の記事によると、業界団体 Open Cloud Coalition が、今回の障害を受けて競争当局に「断固とした措置」を求めた。英国などの議員からも、米国の IT 企業に頼ることへの疑問が出ている。",
+    "欧州のデジタル主権の議論（報道経由）：Politico の報道を引いた The Next Web と Euronews によると、障害はダブリンで EU 首脳が AI について会合していた時期と重なった。フィンランドの欧州議会議員アウラ・サッラ氏は、政府調達で欧州の技術を優先すべきだと主張した。欧州デジタル中小企業連合のトッファレッティ氏は、少数の巨大 IT 企業に頼る危険を指摘した。英国では自由民主党のヴィクトリア・コリンズ議員がデジタル主権戦略を求めた。EU や各国政府の正式な政策対応は確認できていない。",
     "Microsoft 社内で「Code Red」を宣言（Reuters の独占報道。11/24 付で BNN Bloomberg、CTV などが転載。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長はスタッフ向けメモで、今回の障害を「Exchange Online 史上最も顧客に影響したインシデント」と呼び、「これほど多くの顧客がこれほど長くメールを使えなかったことはない」と書いた。「Code Red とは、これがチームの最優先の仕事だということ」とも記したと報じられている。報道によるメモの要点は次のとおり。(1) 世界中の障害を 1 時間以内に解決することを目標にする。(2) そのために負荷の制限（ロードシェディング）、地域ごとの通信の分割、復旧手段の高速化など 5 つの作業分野を設ける。(3) 先に出したメモでは、緊急の修正が全リージョンに届くまで 5〜6 日かかったことを認めた。(4) Substrate の幹部チームと毎日会議を開き、週次でも確認する。メモは金曜日に送られたと報じられており、11/20 とする記事がある（日付は未確認）。M365 Core を統括するアマンダ・シルバー副社長（CVP）も、月曜日付の別のメモで、障害中の対応を「戦場の霧（fog of war）」の中にあったと表現したとされる。報道によると、このメモの内容は次のとおり。(1) 対応にあたった技術者は 11 の Teams チャットで 1 万 1,000 件を超えるメッセージをやり取りした。(2) 5 つの作業分野を示した。(3) システムの稼働データの分析に AI エージェントを使う方針を示した。(4) チャールズ・ラマンナ氏の「問題の部品には約 10 年分の『許容された障害』がある」という言葉を引用した。Microsoft は、今回の障害はサイバー攻撃とも AI エージェントとも関係ないとしている（いずれも Reuters 報道経由。The Star など 11/25 の転載でも確認）"
   ],
   "actions": [
@@ -1315,6 +1316,16 @@
     {
       "label": "Global Competition Review – Cloudy outlook: The Briefing for 13 November 2026",
       "url": "https://globalcompetitionreview.com/article/cloudy-outlook-the-briefing-13-november-2026",
+      "kind": "press"
+    },
+    {
+      "label": "The Next Web – Microsoft outage revives Europe's tech sovereignty push, Politico says",
+      "url": "https://thenextweb.com/news/microsoft-outage-revives-europes-tech-sovereignty-push-politico-says",
+      "kind": "press"
+    },
+    {
+      "label": "Euronews – Can Europe's tech firms really replace Amazon, Google and Microsoft?",
+      "url": "https://euronews.com/2026/11/14/can-europes-tech-firms-really-replace-amazon-google-and-microsoft",
       "kind": "press"
     }
   ],
@@ -3454,6 +3465,10 @@
     {
       "t": "2026-12-05T08:25:00Z",
       "text": "定期確認。新しい公式発表・報道なし。内容の変更なし"
+    },
+    {
+      "t": "2026-12-05T09:25:00Z",
+      "text": "新しい公式発表なし。「世界の影響」に、欧州のデジタル主権の議論（欧州議会議員・英国議員らの発言）を追加（報道経由・Politico を引用した TNW、Euronews）"
     }
   ]
 }
