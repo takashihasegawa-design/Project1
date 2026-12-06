@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T07:25:00Z",
+    "lastUpdated": "2026-12-06T08:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 557,
+    "updateCount": 558,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -656,6 +656,7 @@
     "Microsoft 自身の収益への影響（報道経由・複数報道）：12/1 の UBS Global Technology and AI Conference で、商用事業トップのジャドソン・アルトフ氏が、今回の障害で最大約 5 億ドルの収益減になりうると述べた。主な理由は SLA のサービスクレジットで、Microsoft 365 商用クラウドの前年比成長率を 1〜2 ポイント押し下げる見込み（10 月時点の会社見通しは為替一定で 19%）。低めに見積もっても 2 億ドルを超えるという。報道によると、発言の日に Microsoft 株は約 2% 下げ、ダウ平均の構成銘柄で最も下落した。障害直後の株価の動きは小さかったとする分析もある（TIKR）。アルトフ氏は、SLA に沿ってクレジットを支払い、12 月までの四半期の業績に反映すると説明した。欧州とアジアは米国より影響が大きかったとも述べた。下落率は 2% と 2.4% で報道が分かれる。",
     "英国議会での議論（報道経由）：11/16、閣僚は下院で「悪意ある活動が原因だという兆候はない」と説明した。下院科学技術委員会のチー・オンウラ委員長は、今回の障害は英国のデジタル基盤のレジリエンスの弱さを改めて示したと述べた。The Register によると、同委員長は、政府が IT 支出額や調達先を委員会に示せなかったことも指摘した。閣僚が「公務員の最大 99% が連絡手段を Microsoft に頼っている」と認めたとの報道もある（単一報道）。貴族院では国家レジリエンス委員会のカウシンズ委員長がこの問題を取り上げ、閣僚は今回の障害から「教訓を検討する」と約束した。",
     "教育機関への影響（報道経由）：Education Week と EdTech Innovation Hub によると、各国の学校や大学でメールや Teams などが使えなくなった。英国では、学校が保護者に、メールではなく電話で連絡するよう求めた。豪州ノーザンテリトリーの教育省は学校で技術的な問題が出ていると説明したが、試験は予定どおり実施された（SBS の報道を引用）。Education Week は、1 社の技術に頼るリスクを示したと論じている。",
+    "米国の医療機関への影響（報道経由）：Becker's Hospital Review、GovInfoSecurity、Insurance Business によると、影響は主にメールや事務・連絡、認証の業務で、電子カルテなどの診療システムはおおむね動き続け、患者の診療は続けられた。メールに Google を使う病院では、直接の影響はほとんどなかった可能性があるとの専門家の見方もある（GovInfoSecurity）。",
     "Microsoft 社内で「Code Red」を宣言（Reuters の独占報道。11/24 付で BNN Bloomberg、CTV などが転載。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長はスタッフ向けメモで、今回の障害を「Exchange Online 史上最も顧客に影響したインシデント」と呼び、「これほど多くの顧客がこれほど長くメールを使えなかったことはない」と書いた。「Code Red とは、これがチームの最優先の仕事だということ」とも記したと報じられている。報道によるメモの要点は次のとおり。(1) 世界中の障害を 1 時間以内に解決することを目標にする。(2) そのために負荷の制限（ロードシェディング）、地域ごとの通信の分割、復旧手段の高速化など 5 つの作業分野を設ける。(3) 先に出したメモでは、緊急の修正が全リージョンに届くまで 5〜6 日かかったことを認めた。(4) Substrate の幹部チームと毎日会議を開き、週次でも確認する。メモは金曜日に送られたと報じられており、11/20 とする記事がある（日付は未確認）。M365 Core を統括するアマンダ・シルバー副社長（CVP）も、月曜日付の別のメモで、障害中の対応を「戦場の霧（fog of war）」の中にあったと表現したとされる。報道によると、このメモの内容は次のとおり。(1) 対応にあたった技術者は 11 の Teams チャットで 1 万 1,000 件を超えるメッセージをやり取りした。(2) 5 つの作業分野を示した。(3) システムの稼働データの分析に AI エージェントを使う方針を示した。(4) チャールズ・ラマンナ氏の「問題の部品には約 10 年分の『許容された障害』がある」という言葉を引用した。Microsoft は、今回の障害はサイバー攻撃とも AI エージェントとも関係ないとしている（いずれも Reuters 報道経由。The Star など 11/25 の転載でも確認）"
   ],
   "actions": [
@@ -1411,6 +1412,21 @@
     {
       "label": "EdTech Innovation Hub – Global Microsoft outage disrupts schools and universities",
       "url": "https://www.edtechinnovationhub.com/news/global-microsoft-outage-disrupts-schools-and-universities-as-outlook-and-teams-problems-continue",
+      "kind": "press"
+    },
+    {
+      "label": "Becker's Hospital Review – Microsoft outage disrupts health systems: 9 updates",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/microsoft-outage-disrupts-health-systems-9-updates/",
+      "kind": "press"
+    },
+    {
+      "label": "GovInfoSecurity – Microsoft outage tests healthcare cyber resilience",
+      "url": "https://www.govinfosecurity.com/microsoft-outage-tests-healthcare-cyber-resilience-a-33389",
+      "kind": "press"
+    },
+    {
+      "label": "Insurance Business – Hospitals, airlines and governments hit by Microsoft outage",
+      "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/hospitals-airlines-and-governments-hit-by-microsoft-outage-as-employee-risk-warnings-mount-597311.aspx",
       "kind": "press"
     }
   ],
@@ -3642,6 +3658,10 @@
     {
       "t": "2026-12-06T07:25:00Z",
       "text": "新しい公式発表なし。「世界の影響」に教育機関への影響を追加（英国の学校は電話連絡を依頼、豪州ノーザンテリトリーの試験は予定どおり。報道経由）"
+    },
+    {
+      "t": "2026-12-06T08:25:00Z",
+      "text": "新しい公式発表なし。「世界の影響」に米国の医療機関への影響を追加（影響は主にメール・事務で、診療システムはおおむね稼働。報道経由）"
     }
   ]
 }
