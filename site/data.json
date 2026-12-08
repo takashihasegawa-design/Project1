@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T05:25:00Z",
+    "lastUpdated": "2026-12-08T06:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 603,
+    "updateCount": 604,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -700,6 +700,10 @@
     {
       "who": "管理者",
       "text": "調査会社 Info-Tech は、Microsoft のサービス正常性で「復旧」と通知されても、すべての業務プロセスが回復したとは限らないと指摘している。業務フローやセキュリティ管理（メール経由の承認やアラートなど）が実際に元に戻ったかを個別に確かめるよう勧めている。業務への影響が大きい場合は、Microsoft とは別の連絡手段・継続手段を用意することも推奨している（Info-Tech のプレスリリース）。"
+    },
+    {
+      "who": "管理者",
+      "text": "【推奨・二次記事】Microsoft 365 管理センターのサービス正常性の履歴は直近約 30 日分しか表示されないとされるため、EX1550543・MO1550821・TM1550488 のインシデントページと事後レビュー（PIR）を早めに保存しておくことが勧められている。障害は 11/12〜13 のため、12 月中旬ごろに表示期間を過ぎる可能性がある（SLA 申請の証拠にもなる。保持期間の扱いは公式文書で未確認）"
     }
   ],
   "sources": [
@@ -1476,6 +1480,11 @@
     {
       "label": "CircleID – How Microsoft's Exchange Outage Cascaded Across the Globe（Kentik のデータ）",
       "url": "https://circleid.com/posts/how-microsofts-exchange-outage-cascaded-across-the-globe",
+      "kind": "press"
+    },
+    {
+      "label": "LazyAdmin：Microsoft 365 outage November 2026（記録保存の推奨）",
+      "url": "https://lazyadmin.nl/office-365/microsoft-365-outage-november-2026/",
       "kind": "press"
     }
   ],
@@ -3891,6 +3900,10 @@
     {
       "t": "2026-12-08T05:25:00Z",
       "text": "定期確認。新しい公式発表・報道なし。内容の変更なし"
+    },
+    {
+      "t": "2026-12-08T06:25:00Z",
+      "text": "「対応すべきこと」に、サービス正常性の履歴が約 30 日で見えなくなる前にインシデントページと PIR を保存するよう勧める二次記事の推奨を追加（公式文書では未確認）。新しい公式発表はなし"
     }
   ]
 }
