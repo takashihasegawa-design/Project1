@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T23:25:00Z",
+    "lastUpdated": "2026-12-10T00:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 645,
+    "updateCount": 646,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -68,7 +68,7 @@
       "name": "Exchange Online / Outlook",
       "group": "コア",
       "state": "restored",
-      "note": "メールキューは大幅に減少し通常レベルに近づく（23:17 公式）。断続的なアクセス障害・遅延は残る可能性"
+      "note": "メールキューは大幅に減少し通常レベルに近づく（23:17 公式）。断続的なアクセス障害・遅延は残る可能性。11/13 のサービス正常性には、Exchange Online に依存する Microsoft 365 の 19 サービスが影響を受けたと記載されていたと報じられている（PPC Land。公式の原文は未確認）"
     },
     {
       "name": "Microsoft Teams",
@@ -1507,6 +1507,11 @@
     {
       "label": "Open Democracy: Microsoft outage raises questions over UK's critical digital infrastructure（原文未確認）",
       "url": "https://www.opendemocracy.net/microsoft-outage-raises-questions-over-uks-critical-digital-infrastructure/",
+      "kind": "press"
+    },
+    {
+      "label": "PPC Land: Microsoft 365 email outage hits 19 services from Outlook to Copilot",
+      "url": "https://ppc.land/microsoft-365-email-outage-hits-19-services-from-outlook-to-copilot/",
       "kind": "press"
     }
   ],
@@ -4090,6 +4095,10 @@
     {
       "t": "2026-12-09T23:25:00Z",
       "text": "定期確認。新しい公式発表・報道なし。内容の変更なし"
+    },
+    {
+      "t": "2026-12-10T00:25:00Z",
+      "text": "Exchange Online の項目に、Exchange に依存する 19 サービスが影響を受けたとの報道（PPC Land。公式の原文は未確認）を追記。新しい公式発表はなし"
     }
   ]
 }
