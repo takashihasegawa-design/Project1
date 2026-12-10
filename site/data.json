@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T18:25:00Z",
+    "lastUpdated": "2026-12-10T19:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 664,
+    "updateCount": 665,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -685,6 +685,7 @@
     "ドイツの専門家の警告（dpa 配信。channelpartner.de・boerse-online.de などが転載。検索結果の要約による情報で原文は未確認）：IT 業界団体 Bitkom の調査では、Microsoft が全面停止すれば生産や業務に影響が出ると答えた企業が大半だった。重要インフラの専門家グループ AG KRITIS の関係者は、ドイツや欧州にも代わりの事業者は十分あると指摘した。別の専門家は、ドイツの行政職員の 9 割超が毎日 Microsoft 製品を使っていると述べた",
     "ニュージーランド移民局（INZ）への影響（ビザ情報サイトなどの報道経由。INZ の原文は未確認）：INZ は 11/13、すべてのビザ申請の処理を当面停止すると告知し、新しい申請システム Enhanced Immigration Online からも申請できなくなった。電子渡航認証（NZeTA）は通常どおり使えた。11/16 に予定していた制度変更（新しい短期卒業生就労ビザなど）は 11/23 に延期され、その後 INZ はシステムが復旧したと案内した。なおインドの航空会社のメール障害について、Canberra Times は IndiGo とアカサ航空を挙げており、他の報道（IndiGo とエア・インディア）と一部食い違う",
     "米国の裁判所への影響（報道経由。原文未確認）：米連邦第 10 巡回区控訴裁判所の書記官室は、木曜日の大半にわたりメールを送受信できなかったと報じられている（Cointelegraph が引用）。米連邦政府機関の具体的な影響は確認されていない",
+    "中東・アフリカ（報道経由。原文未確認）：アラブ首長国連邦（UAE）の Gulf News は、UAE の利用者にも影響が出たと報じた。南アフリカの EWN も 11/13 に障害を報じている。Downdetector が X に投稿した地図では、南北アメリカのほか、欧州・アジア・アフリカの一部に影響が広がっていた。各国での影響の規模は確認できていない",
     "Microsoft 社内で「Code Red」を宣言（Reuters の独占報道。11/24 付で BNN Bloomberg、CTV などが転載。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長はスタッフ向けメモで、今回の障害を「Exchange Online 史上最も顧客に影響したインシデント」と呼び、「これほど多くの顧客がこれほど長くメールを使えなかったことはない」と書いた。「Code Red とは、これがチームの最優先の仕事だということ」とも記したと報じられている。報道によるメモの要点は次のとおり。(1) 世界中の障害を 1 時間以内に解決することを目標にする。(2) そのために負荷の制限（ロードシェディング）、地域ごとの通信の分割、復旧手段の高速化など 5 つの作業分野を設ける。(3) 先に出したメモでは、緊急の修正が全リージョンに届くまで 5〜6 日かかったことを認めた。(4) Substrate の幹部チームと毎日会議を開き、週次でも確認する。メモは金曜日に送られたと報じられており、11/20 とする記事がある（日付は未確認）。M365 Core を統括するアマンダ・シルバー副社長（CVP）も、月曜日付の別のメモで、障害中の対応を「戦場の霧（fog of war）」の中にあったと表現したとされる。報道によると、このメモの内容は次のとおり。(1) 対応にあたった技術者は 11 の Teams チャットで 1 万 1,000 件を超えるメッセージをやり取りした。(2) 5 つの作業分野を示した。(3) システムの稼働データの分析に AI エージェントを使う方針を示した。(4) チャールズ・ラマンナ氏の「問題の部品には約 10 年分の『許容された障害』がある」という言葉を引用した。Microsoft は、今回の障害はサイバー攻撃とも AI エージェントとも関係ないとしている（いずれも Reuters 報道経由。The Star など 11/25 の転載でも確認）"
   ],
   "actions": [
@@ -1598,6 +1599,16 @@
     {
       "label": "Cointelegraph：Microsoft 365 global outage hits Outlook, Teams, AI services（原文未確認）",
       "url": "https://cointelegraph.com/news/microsoft-365-global-outage-outlook-teams-ai-services",
+      "kind": "press"
+    },
+    {
+      "label": "Gulf News：Microsoft outage explained – how it is hitting UAE users（原文未確認）",
+      "url": "https://gulfnews.com/technology/microsoft-outage-explained-what-went-wrong-with-outlook-and-teams-and-how-it-is-hitting-uae-users-1.500745901",
+      "kind": "press"
+    },
+    {
+      "label": "EWN：Global outage hits Microsoft Outlook（11/13、原文未確認）",
+      "url": "https://ewn.co.za/2026/11/13/global-outage-hits-microsoft-outlook",
       "kind": "press"
     }
   ],
@@ -4257,6 +4268,10 @@
     {
       "t": "2026-12-10T18:25:00Z",
       "text": "定期確認。新しい公式発表・報道なし。補足：next.ink 掲載の PDF は 11/15 付の暫定 PIR（最終版ではない）であることを検索結果で再確認。最終 PIR の原文と 13 項目の一覧は引き続き未確認。内容の変更なし"
+    },
+    {
+      "t": "2026-12-10T19:25:00Z",
+      "text": "世界の反応に中東・アフリカの項目を追加（UAE の Gulf News、南アフリカの EWN の報道、Downdetector の地図。影響の規模は未確認・原文未確認）。新しい公式発表はなし"
     }
   ]
 }
