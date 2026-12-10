@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T22:25:00Z",
+    "lastUpdated": "2026-12-10T23:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 668,
+    "updateCount": 669,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -642,6 +642,11 @@
     {
       "t": "",
       "text": "古川デジタル大臣が Microsoft の日本法人社長と面会し、再発防止と速やかな情報提供を求めたと報じられている（NHK、11/20 付。面会日は「20日朝」とされるが記事内の表記と食い違う部分があり未確認。原文は未確認）",
+      "kind": "press"
+    },
+    {
+      "t": "",
+      "text": "金融市場・企業の代替手段（日経・Bloomberg などの報道を TechRadar、TechSpot、Finance Magnates などが紹介。原文は未確認）：ある証券会社は、メールに Microsoft のシステムを使っているため、国内の資産運用会社に発注を控えるよう求めたと報じられた。市場関係者は取引内容の確認にファクスを使い、東京の商社の社員は注文書や見積書をファクスで送った（初めてファクスを使ったという）。三重県は住民に電話かファクスで連絡するよう呼びかけ、中部電力やブラザー工業は社外とのやり取りをメールから電話に切り替えたとされる",
       "kind": "press"
     }
   ],
@@ -1626,6 +1631,11 @@
     {
       "label": "Bloomberg：Microsoft Outage Sends Traders Back to Phones and Fax（原文未確認）",
       "url": "https://news.bgov.com/capital-markets/microsoft-outage-gums-up-markets-forces-traders-to-use-phones",
+      "kind": "press"
+    },
+    {
+      "label": "TechRadar：Microsoft 365 の障害で日本の職員が数年ぶりにファクスを使用（原文未確認）",
+      "url": "https://techradar.com/pro/microsoft-365-outage-saw-japanese-workers-fire-up-their-fax-machines",
       "kind": "press"
     }
   ],
@@ -4301,6 +4311,10 @@
     {
       "t": "2026-12-10T22:25:00Z",
       "text": "世界の反応に金融市場への影響を追加：Euronext の上場担当のメール障害と電話連絡の要請、LSEG の売買・清算は影響なし、ドイツ銀行などのメール不調、日本の金融機関のファクス取引、欧州のレポ取引の停止（Reuters・Bloomberg 経由・原文未確認）。新しい公式発表はなし"
+    },
+    {
+      "t": "2026-12-10T23:25:00Z",
+      "text": "日本の影響に、金融市場・企業の代替手段を追加：証券会社が資産運用会社に発注を控えるよう要請、取引確認や受発注にファクスを使用、三重県の電話・ファクス案内、中部電力・ブラザー工業の電話への切り替え（日経・Bloomberg などの報道経由・原文未確認）。新しい公式発表はなし"
     }
   ]
 }
