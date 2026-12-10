@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T13:25:00Z",
+    "lastUpdated": "2026-12-10T14:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 659,
+    "updateCount": 660,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -683,6 +683,7 @@
     "英国議会・NHS の追加情報（報道経由。原文未確認）：閣僚は、今回の障害で NHS の患者の安全が危険にさらされたとは考えていないと述べたと報じられている（LBC）。下院では保守党のレベッカ・ポール議員が、少なくとも 47 の NHS トラストが問題を報告したと指摘した。一方、インシデント対応体制を発動した NHS トラストは 2 つだけだったとする報道もある。Microsoft の英国法人トップは、AI は障害に一切関与していないと強調した（City A.M.）",
     "社内体制への疑問（報道・論評経由。原文未確認）：Fast Company は、AI 活用を進めながら人員削減や早期退職を続けた経営判断が製品の信頼性を損なっていないかを問い、批判の声を伝えた。最近の退職が障害に関係したかどうかは分かっていないとしている。また Yahoo Finance は、Microsoft が今年少なくとも 6 カ月にわたり、Microsoft 365 の障害を自社の変更作業や保守作業のせいだと説明してきたと数えたと報じられている",
     "ドイツの専門家の警告（dpa 配信。channelpartner.de・boerse-online.de などが転載。検索結果の要約による情報で原文は未確認）：IT 業界団体 Bitkom の調査では、Microsoft が全面停止すれば生産や業務に影響が出ると答えた企業が大半だった。重要インフラの専門家グループ AG KRITIS の関係者は、ドイツや欧州にも代わりの事業者は十分あると指摘した。別の専門家は、ドイツの行政職員の 9 割超が毎日 Microsoft 製品を使っていると述べた",
+    "ニュージーランド移民局（INZ）への影響（ビザ情報サイトなどの報道経由。INZ の原文は未確認）：INZ は 11/13、すべてのビザ申請の処理を当面停止すると告知し、新しい申請システム Enhanced Immigration Online からも申請できなくなった。電子渡航認証（NZeTA）は通常どおり使えた。11/16 に予定していた制度変更（新しい短期卒業生就労ビザなど）は 11/23 に延期され、その後 INZ はシステムが復旧したと案内した。なおインドの航空会社のメール障害について、Canberra Times は IndiGo とアカサ航空を挙げており、他の報道（IndiGo とエア・インディア）と一部食い違う",
     "Microsoft 社内で「Code Red」を宣言（Reuters の独占報道。11/24 付で BNN Bloomberg、CTV などが転載。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長はスタッフ向けメモで、今回の障害を「Exchange Online 史上最も顧客に影響したインシデント」と呼び、「これほど多くの顧客がこれほど長くメールを使えなかったことはない」と書いた。「Code Red とは、これがチームの最優先の仕事だということ」とも記したと報じられている。報道によるメモの要点は次のとおり。(1) 世界中の障害を 1 時間以内に解決することを目標にする。(2) そのために負荷の制限（ロードシェディング）、地域ごとの通信の分割、復旧手段の高速化など 5 つの作業分野を設ける。(3) 先に出したメモでは、緊急の修正が全リージョンに届くまで 5〜6 日かかったことを認めた。(4) Substrate の幹部チームと毎日会議を開き、週次でも確認する。メモは金曜日に送られたと報じられており、11/20 とする記事がある（日付は未確認）。M365 Core を統括するアマンダ・シルバー副社長（CVP）も、月曜日付の別のメモで、障害中の対応を「戦場の霧（fog of war）」の中にあったと表現したとされる。報道によると、このメモの内容は次のとおり。(1) 対応にあたった技術者は 11 の Teams チャットで 1 万 1,000 件を超えるメッセージをやり取りした。(2) 5 つの作業分野を示した。(3) システムの稼働データの分析に AI エージェントを使う方針を示した。(4) チャールズ・ラマンナ氏の「問題の部品には約 10 年分の『許容された障害』がある」という言葉を引用した。Microsoft は、今回の障害はサイバー攻撃とも AI エージェントとも関係ないとしている（いずれも Reuters 報道経由。The Star など 11/25 の転載でも確認）"
   ],
   "actions": [
@@ -1571,6 +1572,16 @@
     {
       "label": "channelpartner.de（dpa）：Experten betrachten Abhängigkeit von Microsoft als Risiko（原文未確認）",
       "url": "https://www.channelpartner.de/article/4248750/experten-betrachten-abhangigkeit-von-microsoft-als-risiko.html",
+      "kind": "press"
+    },
+    {
+      "label": "Visasnews：Global Microsoft outage – New Zealand suspends visa processing（INZ 原文は未確認）",
+      "url": "https://visasnews.com/en/global-microsoft-outage-new-zealand-suspends-visa-processing/",
+      "kind": "press"
+    },
+    {
+      "label": "EIG Law：New Zealand delays system updates after Microsoft outage",
+      "url": "https://eiglaw.com/new-zealand-delays-system-updates-after-microsoft-outage/",
       "kind": "press"
     }
   ],
@@ -4210,6 +4221,10 @@
     {
       "t": "2026-12-10T13:25:00Z",
       "text": "オランダの影響を詳しく追記：allestoringen.nl の Outlook 障害報告が約 2,800 件、トゥウェンテ大学・ラドバウド大学の学生向け告知、政府サイトのメール受信不可（NL Times。原文未確認）。新しい公式発表はなし"
+    },
+    {
+      "t": "2026-12-10T14:25:00Z",
+      "text": "世界の反応に、ニュージーランド移民局のビザ処理停止（NZeTA は影響なし、制度変更を 11/16→11/23 に延期、その後復旧）を追加。インドの航空会社名の報道の食い違い（エア・インディア／アカサ航空）も注記（いずれも報道経由・原文未確認）。新しい公式発表はなし"
     }
   ]
 }
