@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T17:25:00Z",
+    "lastUpdated": "2026-12-11T18:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 687,
+    "updateCount": 688,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -719,7 +719,7 @@
     },
     {
       "who": "全員",
-      "text": "障害中に送ったメールは、復旧後に遅れて届く場合がある。Microsoft はメールのタイムアウトを 48 時間に延長しており（公式）、遅延メールが期限切れで失われにくくなっている。重要なメールは復旧後に届いたか相手と確認する"
+      "text": "障害中に送ったメールは、復旧後に遅れて届く場合がある。Microsoft はメールのタイムアウトを 48 時間に延長しており（公式）、遅延メールが期限切れで失われにくくなっている。重要なメールは復旧後に届いたか相手と確認する。復旧後に 8〜9 時間遅れて届いたメールを確認したアナリストもいる（CBS12 の報道。原文は未確認）"
     },
     {
       "who": "全員",
@@ -1671,6 +1671,11 @@
     {
       "label": "PPC Land：Outlook が復旧、18 時間分のメールも一緒に届く（原文未確認）",
       "url": "https://ppc.land/microsofts-outlook-is-back-and-it-brought-18-hours-of-mail-with-it/",
+      "kind": "press"
+    },
+    {
+      "label": "CBS12：Outlook は復旧？ 大規模障害の後もメールが届かない理由（原文未確認）",
+      "url": "https://cbs12.com/news/nation-world/outlook-working-again-why-some-emails-may-still-be-missing-after-massive-microsoft-outage-outlook-teams-email-dalays-backlog-cities-affected-downdetector",
       "kind": "press"
     }
   ],
@@ -4422,6 +4427,10 @@
     {
       "t": "2026-12-11T17:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。各国の反応に、PPC Land による通信データ上の障害の長さ（約 18 時間、計算上は 17 時間 45 分。PIR の約 23 時間 50 分とは測り方が違う）と、EU の機関への影響はほとんどなかったという報道を追加（原文未確認）"
+    },
+    {
+      "t": "2026-12-11T18:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。遅れて届くメールの項目に、復旧後に 8〜9 時間遅れて届いたメールを確認したアナリストがいるという報道を追記（CBS12、原文未確認）"
     }
   ]
 }
