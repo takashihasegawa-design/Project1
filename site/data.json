@@ -189,7 +189,7 @@
       "kind": "press",
       "source": "報道（Downdetector の集計）",
       "url": "https://www.aljazeera.com/news/2026/11/12/microsoft-outage-hits-tens-of-thousands-of-users",
-      "ja": "米東部 13 時すぎ、Downdetector の Outlook 障害報告が約 13 万件でピーク（TechRadar は最多で 13 万 1,000 件超と報道）。報告数はその後減り、米東部 17:41 ごろには約 3 万 7,000 件になった（Boston Globe などの報道）。Gmail・Zoom・Yahoo メールの障害を報告する利用者もいたが、これは利用者の混乱による便乗的な報告とみられ、それらのサービスの障害は確認されていない（Tom's Guide）",
+      "ja": "米東部 13 時すぎ、Downdetector の Outlook 障害報告が約 13 万件でピーク（TechRadar は最多で 13 万 1,000 件超と報道）。報告数はその後減り、米東部 17:41 ごろには約 3 万 7,000 件になった（Boston Globe などの報道）。Downdetector では Gmail・Zoom・Yahoo メールの障害を報告する利用者もいた（Tom's Guide）。ただし、それらのサービスで障害が起きていたことは確認されていない",
       "en": ""
     },
     {
@@ -4373,7 +4373,7 @@
     },
     {
       "t": "2026-12-11T08:25:00Z",
-      "text": "新しい公式発表、状態の変化はなし。経緯の Downdetector の項目に、最多値（13 万 1,000 件超、TechRadar）、米東部 17:41 ごろに約 3 万 7,000 件まで減ったこと、Gmail などへの便乗的な報告を追記（報道）"
+      "text": "新しい公式発表、状態の変化はなし。経緯の Downdetector の項目に、最多値（13 万 1,000 件超、TechRadar）、米東部 17:41 ごろに約 3 万 7,000 件まで減ったこと、Gmail などの障害を報告する利用者もいたことを追記（報道）"
     }
   ]
 }
