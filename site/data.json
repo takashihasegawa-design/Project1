@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T03:25:00Z",
+    "lastUpdated": "2026-12-11T04:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 673,
+    "updateCount": 674,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -4342,6 +4342,10 @@
     {
       "t": "2026-12-11T03:25:00Z",
       "text": "定時確認。日本語報道（Impress Watch など）も確認したが、新しい公式発表、状態の変化、新しい事実はなし"
+    },
+    {
+      "t": "2026-12-11T04:25:00Z",
+      "text": "定時確認。新しい公式発表、状態の変化、今週の新しい Exchange Online インシデントはなし。11/19 の新しい Outlook の添付ファイル障害（UptimeRobot の記録）は別件の軽い障害なので掲載しない"
     }
   ]
 }
