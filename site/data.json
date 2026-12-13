@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T00:25:00Z",
+    "lastUpdated": "2026-12-13T01:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 718,
+    "updateCount": 719,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -647,6 +647,11 @@
     {
       "t": "",
       "text": "金融市場・企業の代替手段（日経・Bloomberg などの報道を TechRadar、TechSpot、Finance Magnates などが紹介。原文は未確認）：ある証券会社は、メールに Microsoft のシステムを使っているため、国内の資産運用会社に発注を控えるよう求めたと報じられた。市場関係者は取引内容の確認にファクスを使い、東京の商社の社員は注文書や見積書をファクスで送った（初めてファクスを使ったという）。三重県は住民に電話かファクスで連絡するよう呼びかけ、中部電力やブラザー工業は社外とのやり取りをメールから電話に切り替えたとされる",
+      "kind": "press"
+    },
+    {
+      "t": "2026-11-12T19:00:00Z",
+      "text": "共同通信の配信記事（神奈川新聞・熊本日日新聞などが掲載）：Downdetector によると、米東部時間 12 日午後 2 時（日本時間 13 日午前 4 時）すぎに Outlook の障害報告が 9 万 7 千件を超えた。ロイターを引用し、OpenAI が Microsoft のサービスとの新たな接続ができないおそれがある問題を調べていると表明し、Anthropic も外部提供元の問題で Microsoft 365 との接続機能に影響が出たと説明したと伝えた（地元への具体的な影響は報じていない）",
       "kind": "press"
     }
   ],
@@ -1815,6 +1820,16 @@
     {
       "label": "Dark Reading：Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond（原文未確認）",
       "url": "https://darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "kind": "press"
+    },
+    {
+      "label": "神奈川新聞（共同通信配信）：マイクロソフト大規模障害",
+      "url": "https://www.kanaloco.jp/news/social/article-1320201.html",
+      "kind": "press"
+    },
+    {
+      "label": "熊本日日新聞（共同通信配信）：マイクロソフト大規模障害 世界のメール、AIに影響",
+      "url": "https://kumanichi.com/articles/2057254",
       "kind": "press"
     }
   ],
@@ -4690,6 +4705,10 @@
     {
       "t": "2026-12-13T00:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。障害から約 1 か月の時点で、Code Red の進捗に関する新しい報道は見つからない。SLA クレジットの報道（Office Watch、Inc.、Windows Latest など）はすでに掲載済みの内容（請求期限 12/31、自動適用されない、アドバイザリ扱いのインシデントは原則対象外）。「Service Health 上で約 30 時間」「7 時間」という期間は PIR と合わないため採らない"
+    },
+    {
+      "t": "2026-12-13T01:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。国内の項目に共同通信の配信記事を追加：日本時間 13 日午前 4 時すぎに Outlook の障害報告が 9.7 万件超、OpenAI と Anthropic にも影響（ロイター引用）。神奈川県内への具体的な影響は報じていない。「14 日 14:43 に全製品の表示が正常に戻った」という記述は出典を確認できず、「ネットワーク容量の増強」は従来どおり採らない"
     }
   ]
 }
