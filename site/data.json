@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T07:25:00Z",
+    "lastUpdated": "2026-12-13T08:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 725,
+    "updateCount": 726,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -712,6 +712,7 @@
     "米国の州政府（The Center Square の報道、検索結果の要約による。原文は未確認）：ペンシルベニア州では 11/12（木）〜13（金）、議員のメールが約 18 時間使えず、州の約 45 機関に影響が出た。金曜の午後までに州職員全員が Outlook を使えるようになった。州の財務官事務所はメールが止まったが Teams は使えた。州下院の通信・技術委員会のジョー・シレシ委員長は「私の知る限り州全体が止まった」と述べ、全国メディアが伝えた会社の説明はあいまいで、原因に疑問があるとした。Fortune も、裁判所・警察・病院への影響を挙げて、IT を 1 社に頼る「モノカルチャー」の危うさを論じた（原文は未確認）",
     "フランスへの影響（報道経由。検索結果の要約による情報で原文は未確認）：仏メディア（FrenchWeb、Selectra など）によると、オクシタニー地域圏保健庁（ARS Occitanie）や、エールフランス・ドイツ鉄道の連絡業務に影響が出た。franceinfo は、教員・医療従事者・研修講師が Microsoft 365 なしで過ごした一日を伝えた。一方、フランス国内の企業や公的機関の被害をまとめた集計は公表されておらず、仏サイバーセキュリティ庁（ANSSI）や政府の発表も見つかっていない。Microsoft の初期の告知にフランスが含まれていなかったと指摘する報道もある",
     "南欧（イタリア・スペイン・ポルトガル）への影響（報道経由。検索結果の要約による情報で原文は未確認）：イタリアでは Il Sole 24 Ore が、Downdetector に 11/12 の時点で 1,000 件を超える Outlook の障害報告が寄せられたと報じ、Il Foglio も解説記事を出した。スペインでは El Demócrata が金曜（11/13）も問題が続いたと伝え、ポルトガルでも Portugal Resident が利用者がアカウントにアクセスできない状態が続いたと報じた。これらの国で企業や公的機関が受けた影響を示す具体的な数字や公式発表は見つかっていない",
+    "アイルランド・北アイルランド・スコットランドへの影響（報道経由。検索結果の要約による情報で原文は未確認）：アイルランドの保健サービス庁（HSE）は、メールが送受信できなくなったがサービス自体には影響していないと説明した（Irish Times）。医療用のメールサービス Healthmail も使えなくなり、HSE は医療団体と協力して、医療費の公費負担（GMS）を受ける患者の処方箋の代替経路を用意した。コーク市議会でもメールなど複数のサービスに影響が出た（Irish Examiner）。北アイルランドでは学校・病院・薬局に影響が出たと Irish News が報じ、スコットランド政府は障害を受けて危機対応の体制を立ち上げたと伝えられた。アイルランド政府の各省への影響を示す報道は見つかっていない",
     "Microsoft 社内で「Code Red」を宣言（Reuters の独占報道。11/24 付で BNN Bloomberg、CTV などが転載。社内メモの原文は未確認）：Microsoft 365 Core のジェイソン・ヘンダーソン社長はスタッフ向けメモで、今回の障害を「Exchange Online 史上最も顧客に影響したインシデント」と呼び、「これほど多くの顧客がこれほど長くメールを使えなかったことはない」と書いた。「Code Red とは、これがチームの最優先の仕事だということ」とも記したと報じられている。報道によるメモの要点は次のとおり。(1) 世界中の障害を 1 時間以内に解決することを目標にする。(2) そのために負荷の制限（ロードシェディング）、地域ごとの通信の分割、復旧手段の高速化など 5 つの作業分野を設ける。(3) 先に出したメモでは、緊急の修正が全リージョンに届くまで 5〜6 日かかったことを認めた。(4) Substrate の幹部チームと毎日会議を開き、週次でも確認する。メモは金曜日に送られたと報じられており、11/20 とする記事がある（日付は未確認）。M365 Core を統括するアマンダ・シルバー副社長（CVP）も、月曜日付の別のメモで、障害中の対応を「戦場の霧（fog of war）」の中にあったと表現したとされる。報道によると、このメモの内容は次のとおり。(1) 対応にあたった技術者は 11 の Teams チャットで 1 万 1,000 件を超えるメッセージをやり取りした。(2) 5 つの作業分野を示した。(3) システムの稼働データの分析に AI エージェントを使う方針を示した。(4) チャールズ・ラマンナ氏の「問題の部品には約 10 年分の『許容された障害』がある」という言葉を引用した。Microsoft は、今回の障害はサイバー攻撃とも AI エージェントとも関係ないとしている（いずれも Reuters 報道経由。The Star など 11/25 の転載でも確認）。Forrester のアナリストは、1 時間での復旧という目標を実現するには、問題のあるソフトウェア変更を自動で元に戻す仕組みも必要だと指摘した（Network World の報道。原文は未確認）"
   ],
   "actions": [
@@ -1855,6 +1856,26 @@
     {
       "label": "Nation Thailand：Microsoft outage disrupts Outlook and Krungthai Bank email services（原文未確認）",
       "url": "https://www.nationthailand.com/news/world/40073461",
+      "kind": "press"
+    },
+    {
+      "label": "Irish Times：HSE emails affected as global Microsoft outage hits Ireland（11/13、原文未確認）",
+      "url": "https://www.irishtimes.com/ireland/2026/11/13/hse-emails-affected-as-global-microsoft-outage-hits-ireland/",
+      "kind": "press"
+    },
+    {
+      "label": "Irish Examiner：HSE, Cork councils and State services hit by global Microsoft outage（原文未確認）",
+      "url": "https://www.irishexaminer.com/news/munster/arid-41937195.html",
+      "kind": "press"
+    },
+    {
+      "label": "Irish News：Schools, hospitals and pharmacies impacted by Microsoft outage（北アイルランド、原文未確認）",
+      "url": "https://www.irishnews.com/news/northern-ireland/schools-hospitals-and-pharmacies-impacted-by-microsoft-outage-7J6R4CKGLFCOJAJVBFDHAQPTVI/",
+      "kind": "press"
+    },
+    {
+      "label": "Irish News：Scottish Government activates resilience operations after Microsoft outage（原文未確認）",
+      "url": "https://www.irishnews.com/news/uk/scottish-government-activates-resilience-operations-after-microsoft-outage-BZI4YCAPGZJEFN4TIQFNJ6D3SM/",
       "kind": "press"
     }
   ],
@@ -4758,6 +4779,10 @@
     {
       "t": "2026-12-13T07:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。@MSFT365Status の 12 月の投稿や、新たな Exchange Online のインシデントは検索で見つからない。ヒットした記事（lazyadmin、Office365ITPros、Computerworld など）は 11 月の障害に関するもので、掲載済みの範囲"
+    },
+    {
+      "t": "2026-12-13T08:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。世界の影響にアイルランド・北アイルランド・スコットランドの項目を追加：HSE のメール停止、Healthmail の停止と処方箋の代替経路、コーク市議会、北アイルランドの学校・病院・薬局、スコットランド政府の危機対応体制（いずれも原文未確認）。「木曜 18 時 GMT 開始」は PIR の 16:20 UTC と合わないため採らない。北アイルランドの GP 診療所の 3 分の 2 に影響したという Echo の記事は以前の別の障害のものとみられるため除外"
     }
   ]
 }
