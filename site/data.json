@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T09:25:00Z",
+    "lastUpdated": "2026-12-14T10:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 751,
+    "updateCount": 752,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -4964,6 +4964,10 @@
     {
       "t": "2026-12-14T09:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。12 月の続報や PIR の改訂は見つからない。日本語の PIR 解説（ASCII、PC Watch、窓の杜、ラマンナ氏の X 投稿）は掲載済み。Wccftech の「Windows のバグ」という見出しは PIR の表現と合わないため採らない"
+    },
+    {
+      "t": "2026-12-14T10:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。航空会社・銀行への影響（顧客との連絡に支障、運航は通常どおり、障害に便乗したフィッシングへの注意喚起）と OpenAI・Anthropic への波及は掲載済み。採らないもの：「74 か国」「11 時間」「11/14 まで」（いずれも PIR と合わない）、theresearchers.us の「4.3 億人に影響」（裏付けなし）、Gulf News・Outlook India の記事（以前の Azure と CrowdStrike の件）"
     }
   ]
 }
