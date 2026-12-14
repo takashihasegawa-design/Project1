@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T08:25:00Z",
+    "lastUpdated": "2026-12-14T09:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 750,
+    "updateCount": 751,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -4960,6 +4960,10 @@
     {
       "t": "2026-12-14T08:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。Defender・Purview への影響（Safe Links、DLP、自動ラベル付け、Intune、Defender XDR ポータル）は掲載済み。セキュリティアラートが実際に失われたことを示す公式情報は見つからない。eSecurity Planet の「Windows の欠陥」という原因説明は PIR と合わないため採らない。ベンダーのブログ（Astra、hard2bit）は除外"
+    },
+    {
+      "t": "2026-12-14T09:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。12 月の続報や PIR の改訂は見つからない。日本語の PIR 解説（ASCII、PC Watch、窓の杜、ラマンナ氏の X 投稿）は掲載済み。Wccftech の「Windows のバグ」という見出しは PIR の表現と合わないため採らない"
     }
   ]
 }
