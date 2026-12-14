@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T06:25:00Z",
+    "lastUpdated": "2026-12-14T07:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 748,
+    "updateCount": 749,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -735,7 +735,7 @@
     },
     {
       "who": "全員",
-      "text": "障害中に送ったメールは、復旧後に遅れて届く場合がある。Microsoft はメールのタイムアウトを 48 時間に延長しており（公式）、遅延メールが期限切れで失われにくくなっている。重要なメールは復旧後に届いたか相手と確認する。復旧後に 8〜9 時間遅れて届いたメールを確認したアナリストもいる（CBS12 の報道。原文は未確認）"
+      "text": "障害中に送ったメールは、復旧後に遅れて届く場合がある。Microsoft はメールのタイムアウトを 48 時間に延長しており（公式）、遅延メールが期限切れで失われにくくなっている。重要なメールは復旧後に届いたか相手と確認する。復旧後に 8〜9 時間遅れて届いたメールを確認したアナリストもいる（CBS12 の報道。原文は未確認）。再送するかどうかの目安として、メール関連の事業者 CodeTwo は、配信不能通知（NDR）が返ってこなかったメールは届いたとみなしてよく、NDR が返ってきたメールは送り主が再送する必要があると案内している。メール配信の専門ブログ Suped も、サービスが復旧しても、すでに期限切れになったか最終的な NDR を受け取ったメールの配信は再開されないとして、利用者に再送を頼む前にメッセージの状態を確認するよう勧めている（いずれも事業者の公開情報。原文未確認）"
     },
     {
       "who": "全員",
@@ -1947,6 +1947,16 @@
     {
       "label": "247 Wall St.：Microsoft CEO が Outlook 障害に「大変申し訳ない」（11/19、原文未確認）",
       "url": "https://247wallst.com/investing/2026/11/19/microsofts-ceo-says-hes-extremely-sorry-for-the-outlook-outage/",
+      "kind": "press"
+    },
+    {
+      "label": "CodeTwo ステータス：[Global] Email delivery issues（NDR が返ったメールは再送が必要。原文未確認）",
+      "url": "https://status.codetwo.com/incidents/l59plwkhr9n2",
+      "kind": "press"
+    },
+    {
+      "label": "Suped：11/12 の Microsoft 365 障害で Exchange Online のメールが乱れる（原文未確認）",
+      "url": "https://www.suped.com/blog/november-12-microsoft-365-outage-disrupts-exchange-online-email",
       "kind": "press"
     }
   ],
@@ -4942,6 +4952,10 @@
     {
       "t": "2026-12-14T06:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。欧州の報道（ドイツ当局と Microsoft の連絡、政府サイトのメール受信停止、オランダの allestoringen.nl の件数）は掲載済み。スウェーデンとポーランドの報道は見つからない。Euronews や BornCity の「70〜74 か国」と「24 時間超」は採らない方針を継続"
+    },
+    {
+      "t": "2026-12-14T07:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。「管理者の対応」のメール遅延の項目に、再送するかどうかの目安を追記：NDR が返らなければ届いたとみなし、返ったものは再送する（CodeTwo）、期限切れや NDR 確定のメールは復旧しても配信されない（Suped）。どちらも事業者の公開情報で、原文未確認。Zoho のタイムアウト 48 時間延長は公式情報として掲載済み"
     }
   ]
 }
