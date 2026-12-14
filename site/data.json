@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T10:25:00Z",
+    "lastUpdated": "2026-12-14T11:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 752,
+    "updateCount": 753,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -68,7 +68,7 @@
       "name": "Exchange Online / Outlook",
       "group": "コア",
       "state": "restored",
-      "note": "メールキューは大幅に減少し通常レベルに近づく（23:17 公式）。断続的なアクセス障害・遅延は残る可能性。11/13 のサービス正常性には、Exchange Online に依存する Microsoft 365 の 19 サービスが影響を受けたと記載されていたと報じられている（PPC Land。公式の原文は未確認）"
+      "note": "メールキューは大幅に減少し通常レベルに近づく（23:17 公式）。断続的なアクセス障害・遅延は残る可能性。11/13 のサービス正常性には、Exchange Online に依存する Microsoft 365 の 19 サービスが影響を受けたと記載されていたと報じられている（PPC Land。公式の原文は未確認）。同じ報道では、影響は Teams の予定表や Copilot のほか Microsoft Graph にも及んだとされる（PPC Land。原文未確認）"
     },
     {
       "name": "Microsoft Teams",
@@ -4968,6 +4968,10 @@
     {
       "t": "2026-12-14T10:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。航空会社・銀行への影響（顧客との連絡に支障、運航は通常どおり、障害に便乗したフィッシングへの注意喚起）と OpenAI・Anthropic への波及は掲載済み。採らないもの：「74 か国」「11 時間」「11/14 まで」（いずれも PIR と合わない）、theresearchers.us の「4.3 億人に影響」（裏付けなし）、Gulf News・Outlook India の記事（以前の Azure と CrowdStrike の件）"
+    },
+    {
+      "t": "2026-12-14T11:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。12 月 14 日に Exchange Online の新たな障害は見つからない。Exchange Online の項目に、影響が Microsoft Graph にも及んだという報道を追記（PPC Land、原文未確認）"
     }
   ]
 }
