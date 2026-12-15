@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15T06:25:00Z",
+    "lastUpdated": "2026-12-15T07:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 772,
+    "updateCount": 773,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5088,6 +5088,10 @@
     {
       "t": "2026-12-15T06:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。Code Red の 12 月の進捗報道も見つからない。検索結果（Cybernews、TechRepublic、Office Watch、IBTimes など）は 11 月下旬の報道で、要点は掲載済み。「Windows のスケーラビリティ不具合」という原因説明は PIR の表現（ネットワーク ゲートウェイの潜在的な不具合）と合わないため採らない。InfoWorld の「約 9 時間」は別の障害の記事のため除外"
+    },
+    {
+      "t": "2026-12-15T07:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。欧州の主権をめぐる動きで検索した。Politico 経由のサッラ欧州議会議員の発言（ダブリン）、ドイツ鉄道、Euronext、Anadolu、Brussels Signal の報道は掲載済み。採らないもの：ITPro の教育省の件（1 月 24 日の別件）、Paubox の「12 時間」（PIR と合わない）、2020〜2025 年の別件の記事"
     }
   ]
 }
