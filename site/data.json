@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15T15:25:00Z",
+    "lastUpdated": "2026-12-15T16:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 781,
+    "updateCount": 782,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5124,6 +5124,10 @@
     {
       "t": "2026-12-15T15:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。「欧州の政府機関」に 2 点を追記（いずれも報道の要約で、原文は未確認）。ドイツ連邦政府は、自らのシステムは Microsoft のクラウドに依存していないと説明。EUIPO は 11/16、解消を Microsoft に確認したと告知。採らないもの：「74 か国」「70 か国」（PIR と合わない）、Windows Central・TechCrunch の記事（別の障害）"
+    },
+    {
+      "t": "2026-12-15T16:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。12 月の Copilot・Teams・SharePoint 関連で新しい障害は見つからない。採らないもの：Windows Latest の「ネットワーク更新の失敗が原因」（PIR と合わない）、BleepingComputer の欧州の Copilot 障害（日付不明の別件）、広島大学の 2025 年 12 月・2026 年 1 月の状況記録（別件）"
     }
   ]
 }
