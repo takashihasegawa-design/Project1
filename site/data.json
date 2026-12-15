@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15T20:25:00Z",
+    "lastUpdated": "2026-12-15T21:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 786,
+    "updateCount": 787,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5144,6 +5144,10 @@
     {
       "t": "2026-12-15T20:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。米議会の公聴会や上院議員の書簡で検索したが、今回の障害に関するものは見つからない。Axios（裁判所・議会への影響）と、議員が説明を求めた報道（WSET など）は掲載済み。採らないもの：グラスリー議員・NetChoice の書簡（2024 年の CrowdStrike の件）、ワイデン議員の書簡（2023 年のメール侵害）、Just the News の「18 時間」（PIR と合わない）"
+    },
+    {
+      "t": "2026-12-15T21:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。12 月に出た Microsoft 公式の可用性・復旧力に関するブログや Ignite での発表は見つからない。Computerworld、CIO、暫定 PIR は掲載済み。採らないもの：Xurrent ブログの開始時刻「16:17 UTC」（PIR の 16:20 UTC と合わない）、InfoWorld・ITPro・eWEEK の Exchange 障害の記事（以前の別の障害）、Mimecast の論評（ベンダーのブログ）"
     }
   ]
 }
