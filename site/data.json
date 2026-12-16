@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T17:25:00Z",
+    "lastUpdated": "2026-12-16T18:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 807,
+    "updateCount": 808,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5228,6 +5228,10 @@
     {
       "t": "2026-12-16T17:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。Code Red（全社的な緊急対応）の 12 月の進捗は見つからない。検索で出たのは掲載済みの報道（Reuters 経由のメモ、Nadella 氏の DealBook での謝罪、Henderson 氏のメモ、技術者の 1 万 1000 件のメッセージ、SLA クレジットの請求期限 12/31、Office Watch、Cybernews、GadgetReview、IBTimes など）だけ。「Windows のスケーラビリティ欠陥」という記述は事後報告書（ゲートウェイの潜在的な欠陥）と食い違うため、これまでどおり不採用"
+    },
+    {
+      "t": "2026-12-16T18:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。検索で出たのは 11/12 の掲載済みの報道（Computerworld、CIO、BleepingComputer、Wccftech、Office Watch、WindowsForum、IBTimes）と、まだ掲載していない YourStory、Help Desk Geek、CIO Africa、Rescana、Technobezz の記事。いずれも新しい事実はない。米国の Outlook 障害報告のピーク『138,058 件』（検索結果の要約による、単一報道）は、掲載済みの約 13 万〜13 万 1,000 件超（TechRadar）と合わないため保留。開始時刻 16:17 UTC・17:35 UTC・約 18:00 UTC、継続時間 30 時間 5 分、『ネットワークドライバー更新』を原因とする記述（ITPro の過去の別の障害）は事後報告書と食い違うため、これまでどおり不採用"
     }
   ]
 }
