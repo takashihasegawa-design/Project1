@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T09:25:00Z",
+    "lastUpdated": "2026-12-16T10:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 799,
+    "updateCount": 800,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5196,6 +5196,10 @@
     {
       "t": "2026-12-16T09:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。ナデラ CEO の謝罪（DealBook、Ignite、クレイマー氏の番組）と株価の反応は掲載済みで、12 月の新しい発言や報道は見つからない。採らないもの：Latin Times の「74 か国」（PIR と合わない）、Euronews の 2024 年 7 月の株価記事、Computerworld の以前の Exchange 障害の記事（いずれも別件）"
+    },
+    {
+      "t": "2026-12-16T10:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。12 月 16 日時点で Microsoft 365・Outlook の新たな障害の報道は見つからない。検索で出たのは 11/12 の障害の報道（Tom's Guide、TechRadar、BleepingComputer、CBS、いずれも掲載済み）と、3/16・9 月の別の障害だけ"
     }
   ]
 }
