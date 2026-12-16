@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T13:25:00Z",
+    "lastUpdated": "2026-12-16T14:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 803,
+    "updateCount": 804,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5212,6 +5212,10 @@
     {
       "t": "2026-12-16T13:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。12 月 16 日付の @MSFT365Status の投稿や障害情報は確認できない。検索で出たのは公式ヘルプのページと、日付のない第三者の監視サイト（IsDown、StatusGator、UptimeRobot など。スナップショット同士で内容が食い違う）だけで、掲載しない"
+    },
+    {
+      "t": "2026-12-16T14:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。根本原因について掲載済みの報道（Expert Insights、Network World、BleepingComputer、TweakTown、Magica、NeoTeo）の再掲を確認した。NeoTeo の「米国東部の Teams ゲートウェイでルーティング問題が起き、自動フェイルオーバーが起きた」という記述（検索結果の要約による、単一報道）は、Microsoft が事後報告書でフェイルオーバーを『通常運用の一部』と説明している点と食い違うため本文には入れず保留。ロック競合について新しい技術的な詳細は見つからない"
     }
   ]
 }
