@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T15:25:00Z",
+    "lastUpdated": "2026-12-16T16:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 805,
+    "updateCount": 806,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5220,6 +5220,10 @@
     {
       "t": "2026-12-16T15:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。企業の事業継続・メール継続性の観点から検索した。出たのは 2026 年 1 月の別の障害（9 時間超）の記事、ベンダーのブログ（Veeam、Mimecast、Proton、CrashPlan、Barracuda、Eon）、個人の LinkedIn・Medium 投稿、掲載済みの GovTech・InformationWeek だけで、新しく採用できる情報はない"
+    },
+    {
+      "t": "2026-12-16T16:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。日本語の報道を中心に、12 月の再発防止策の進捗を探したが見つからない。検索で出たのは掲載済みの報道（ビジネス+IT、窓の杜、PC Watch、Windows Central、ABC7、Windows Report の『未配信メール』）だけ"
     }
   ]
 }
