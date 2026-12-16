@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T02:25:00Z",
+    "lastUpdated": "2026-12-16T03:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 792,
+    "updateCount": 793,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5168,6 +5168,10 @@
     {
       "t": "2026-12-16T02:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。障害から 1 か月を振り返る報道は見つからない。CIO 向けの教訓（Info-Tech、Metrigy のラザー氏、GovTech のローマン氏、CIO Dive、Network World と Forrester の 1 時間復旧目標）は掲載済み。TechTarget・InformationWeek・SC World の論評も同じ論点で、新しい事実はない。「ネットワーク容量の増強」という原因説明（LinkedIn の個人の投稿）と、Computerworld・eWEEK・InfoWorld の以前の障害の記事は採らない"
+    },
+    {
+      "t": "2026-12-16T03:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。@MSFT365Status の新しい投稿は検索で見つからない（ヒットしたのは 1 月 22 日の MO1221364 など別の障害の投稿と、第三者の監視サイトだけ）"
     }
   ]
 }
