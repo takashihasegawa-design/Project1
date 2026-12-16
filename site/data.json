@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T08:25:00Z",
+    "lastUpdated": "2026-12-16T09:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 798,
+    "updateCount": 799,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5192,6 +5192,10 @@
     {
       "t": "2026-12-16T08:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。Teams のフェイルオーバーとゲートウェイ共有の経緯（暫定 PIR）、朝の Teams 障害 TM1550488、Downdetector の約 13 万件、Office 365 for IT Pros の解説はいずれも掲載済み。採らないもの：「ネットワーク容量の増強」による原因説明（最終 PIR と合わない）、BleepingComputer の DDoS による 9 時間の障害と Computerworld 4008172（いずれも別件）"
+    },
+    {
+      "t": "2026-12-16T09:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。ナデラ CEO の謝罪（DealBook、Ignite、クレイマー氏の番組）と株価の反応は掲載済みで、12 月の新しい発言や報道は見つからない。採らないもの：Latin Times の「74 か国」（PIR と合わない）、Euronews の 2024 年 7 月の株価記事、Computerworld の以前の Exchange 障害の記事（いずれも別件）"
     }
   ]
 }
