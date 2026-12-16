@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T16:25:00Z",
+    "lastUpdated": "2026-12-16T17:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 806,
+    "updateCount": 807,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5224,6 +5224,10 @@
     {
       "t": "2026-12-16T16:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。日本語の報道を中心に、12 月の再発防止策の進捗を探したが見つからない。検索で出たのは掲載済みの報道（ビジネス+IT、窓の杜、PC Watch、Windows Central、ABC7、Windows Report の『未配信メール』）だけ"
+    },
+    {
+      "t": "2026-12-16T17:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。Code Red（全社的な緊急対応）の 12 月の進捗は見つからない。検索で出たのは掲載済みの報道（Reuters 経由のメモ、Nadella 氏の DealBook での謝罪、Henderson 氏のメモ、技術者の 1 万 1000 件のメッセージ、SLA クレジットの請求期限 12/31、Office Watch、Cybernews、GadgetReview、IBTimes など）だけ。「Windows のスケーラビリティ欠陥」という記述は事後報告書（ゲートウェイの潜在的な欠陥）と食い違うため、これまでどおり不採用"
     }
   ]
 }
