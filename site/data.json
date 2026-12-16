@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T01:25:00Z",
+    "lastUpdated": "2026-12-16T02:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 791,
+    "updateCount": 792,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5164,6 +5164,10 @@
     {
       "t": "2026-12-16T01:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。カナダの集団訴訟（Diamond & Diamond、オンタリオ州）は、まだ裁判所の認証が出ていない。報道されていたほかの動き（Consumer Law Group による調査、MobileSyrup・CP24 の報道）は掲載済み。採らないもの：ケベック州の Transport Vitesse 事件（対象期間が 2025 年 3 月からの別件）、briefglance の「1 億ドル」（単一の情報源で裏付けなし）"
+    },
+    {
+      "t": "2026-12-16T02:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。障害から 1 か月を振り返る報道は見つからない。CIO 向けの教訓（Info-Tech、Metrigy のラザー氏、GovTech のローマン氏、CIO Dive、Network World と Forrester の 1 時間復旧目標）は掲載済み。TechTarget・InformationWeek・SC World の論評も同じ論点で、新しい事実はない。「ネットワーク容量の増強」という原因説明（LinkedIn の個人の投稿）と、Computerworld・eWEEK・InfoWorld の以前の障害の記事は採らない"
     }
   ]
 }
