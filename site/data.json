@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T06:25:00Z",
+    "lastUpdated": "2026-12-16T07:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 796,
+    "updateCount": 797,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -656,7 +656,7 @@
     }
   ],
   "worldwide": [
-    "Microsoft Threat Intelligence：11月13日、障害中にメールが保留されたと装い、24 時間以内のリンククリックを促すフィッシングを確認（報道）。Mimecast・Field Effect も同種の偽メール、SMS、偽 IT サポート電話を報告。McAfee もブログで、今回の障害が詐欺の手口に使われやすいと注意を促した（McAfee ブログ、原文未確認）",
+    "Microsoft Threat Intelligence：11月13日、障害中にメールが保留されたと装い、24 時間以内のリンククリックを促すフィッシングを確認（報道）。Mimecast・Field Effect も同種の偽メール、SMS、偽 IT サポート電話を報告。McAfee もブログで、今回の障害が詐欺の手口に使われやすいと注意を促した（McAfee ブログ、原文未確認）。報道によると、Microsoft はセキュリティブログ（11/16）で、偽メールの送信元に moments-notice.com、planetmaison.com、newbooker.com などのドメインが使われたと示した。正規のサービス正常性の通知が、保留メールの「復元」のために Microsoft 以外のサイトへ誘導することはないとも説明した。Kaspersky は、攻撃者の端末を被害者のアカウントにつなぐデバイスコード型のフィッシングにも注意を呼びかけた（Windows Central、Windows Report、iTnews などの報道。Microsoft のブログ原文は未確認）",
     "米ニューヨーク市緊急事態管理局：市機関へのメールや Microsoft システムに依存する市のオンラインサービスで遅延や一時的な障害が起こりうると告知",
     "米オハイオ州サミット郡：メールの代わりに電話での連絡を呼びかけ",
     "Defender for Office 365 の Safe Links が URL を検証できない場合があり、Outlook や Teams でのリンククリックに影響の可能性",
@@ -5184,6 +5184,10 @@
     {
       "t": "2026-12-16T06:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。「保険業界の損失推計」に追記：Bracewell の分析（財物保険の会社は大半の請求を断る見込み）と、サイバー保険では悪意のない障害を依存先事業中断の補償に含む契約が必要だという指摘（Global Finance など、原文未確認）。採らないもの：Lockton の「11 月 25 日（月）」と 2024 年 11 月の障害の記述（別件）、CyberCube 関連記事の「38 時間・70 か国以上」（PIR と合わない）"
+    },
+    {
+      "t": "2026-12-16T07:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。「Microsoft Threat Intelligence」の項目に、障害に便乗したフィッシングの続報を追記：Microsoft セキュリティブログ（11/16）が示した送信元ドメイン（moments-notice.com など）、正規の通知は外部サイトへ誘導しないという説明、Kaspersky のデバイスコード型フィッシングへの注意喚起（いずれも報道経由で、ブログ原文は未確認）。「偽の返金の申し出」は単一の報道で裏付けがないため載せない"
     }
   ]
 }
