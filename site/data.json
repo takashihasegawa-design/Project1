@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T07:25:00Z",
+    "lastUpdated": "2026-12-16T08:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 797,
+    "updateCount": 798,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5188,6 +5188,10 @@
     {
       "t": "2026-12-16T07:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。「Microsoft Threat Intelligence」の項目に、障害に便乗したフィッシングの続報を追記：Microsoft セキュリティブログ（11/16）が示した送信元ドメイン（moments-notice.com など）、正規の通知は外部サイトへ誘導しないという説明、Kaspersky のデバイスコード型フィッシングへの注意喚起（いずれも報道経由で、ブログ原文は未確認）。「偽の返金の申し出」は単一の報道で裏付けがないため載せない"
+    },
+    {
+      "t": "2026-12-16T08:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。Teams のフェイルオーバーとゲートウェイ共有の経緯（暫定 PIR）、朝の Teams 障害 TM1550488、Downdetector の約 13 万件、Office 365 for IT Pros の解説はいずれも掲載済み。採らないもの：「ネットワーク容量の増強」による原因説明（最終 PIR と合わない）、BleepingComputer の DDoS による 9 時間の障害と Computerworld 4008172（いずれも別件）"
     }
   ]
 }
