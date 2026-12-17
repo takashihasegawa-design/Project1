@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T19:25:00Z",
+    "lastUpdated": "2026-12-17T20:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 833,
+    "updateCount": 834,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5363,6 +5363,10 @@
     {
       "t": "2026-12-17T19:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。最終 PIR（11/20）の 13 項目の対策について、進捗の報道は見つからない。掲載済みの内容（ラマンナ氏の『3 か月超問題なく稼働』、メールの有効期限を 48 時間に延長、容量 14% 減、Teams のフェイルオーバー、TechCrunch、Constellation Research、Channel Dive）を確認した。TechPowerUp、Digit の記事も新しい事実はない。Digit の『17 時間』は、これまでどおり不採用"
+    },
+    {
+      "t": "2026-12-17T20:25:00Z",
+      "text": "定期確認：MO1550821/EX1550543 の12月の公式更新、是正13項目の進捗報告は検索で見当たらず。既知の予備・最終PIR報道のみ（「core authentication configuration」「Windows bug」表記は既存方針どおり不採用）。本文変更なし。"
     }
   ]
 }
