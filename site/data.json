@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T02:25:00Z",
+    "lastUpdated": "2026-12-17T03:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 816,
+    "updateCount": 817,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5289,6 +5289,10 @@
     {
       "t": "2026-12-17T02:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。是正策の展開状況について、12 月の進捗報告（Microsoft のブログや Tech Community を含む）は見つからない。検索で出たのは掲載済みの報道（Channel Dive、The Register、UC Today、Expert Insights、BleepingComputer、事後報告書の PDF）と、過去の別の Exchange 障害（EX1256020 など）の記事だけ"
+    },
+    {
+      "t": "2026-12-17T03:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。業績・株価・Google Workspace への乗り換えといった観点の新しい報道は見つからない。検索で出たのは 11/12〜13 当時の報道で、掲載済みのもの（Al Jazeera、Latin Times、TechRepublic、BleepingComputer、Wccftech、WindowsForum）と、まだ掲載していないもの（SOCRadar、Sangfor、EM360、Pureinfotech、ABC11、Interesting Engineering）がある。いずれも新しい事実はない。『設定変更』を原因とする記述は事後報告書と食い違うため、これまでどおり不採用"
     }
   ]
 }
