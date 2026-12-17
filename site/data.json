@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T08:25:00Z",
+    "lastUpdated": "2026-12-17T09:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 822,
+    "updateCount": 823,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5318,6 +5318,10 @@
     {
       "t": "2026-12-17T08:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。12/17 時点で Microsoft 365・Outlook・Teams の新たな障害の報道は見つからない。検索で出たのは 11/12 の掲載済みの報道（Tom's Guide、CBS、ABC7、TechRadar、BleepingComputer）、Philadelphia Inquirer の当日の記事、1 月の別の障害の記事だけ。『Downdetector に 24 時間で約 35 万件』という数字は、これまでどおり出典が確かでないため不採用"
+    },
+    {
+      "t": "2026-12-17T09:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。ドイツ・フランス・オランダの政府がこの障害を受けて正式な見直しを始めたという報道は見つからない。検索で出たのは掲載済みの内容（Politico・TNW の『デジタル主権の議論再燃』、ダブリンの AI サミット、フィンランドの欧州議会議員、コリンズ議員、Il Foglio、Euronews）と、ベンダー・業界団体のブログ（Tuta、Nextcloud、Digital Samba）だけ。『74 か国』は、これまでどおり不採用"
     }
   ]
 }
