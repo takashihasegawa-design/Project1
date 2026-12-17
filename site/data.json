@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T01:25:00Z",
+    "lastUpdated": "2026-12-17T02:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 815,
+    "updateCount": 816,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5285,6 +5285,10 @@
     {
       "t": "2026-12-17T01:25:00Z",
       "text": "新しい公式発表、状態の変化はなし。SLA クレジットの請求期限（12/31。リセラー経由はそれより早い）について改めて確認したが、掲載済みの内容（Office Watch、LazyAdmin、Tech Insider、Windows Latest、Inc.、Partner Center の手順）以外に新しい情報はない。12/31 という期限を Microsoft 自身が示した資料は、引き続き見つからない"
+    },
+    {
+      "t": "2026-12-17T02:25:00Z",
+      "text": "新しい公式発表、状態の変化はなし。是正策の展開状況について、12 月の進捗報告（Microsoft のブログや Tech Community を含む）は見つからない。検索で出たのは掲載済みの報道（Channel Dive、The Register、UC Today、Expert Insights、BleepingComputer、事後報告書の PDF）と、過去の別の Exchange 障害（EX1256020 など）の記事だけ"
     }
   ]
 }
