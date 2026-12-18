@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18T02:25:00Z",
+    "lastUpdated": "2026-12-18T03:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 840,
+    "updateCount": 841,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -25,7 +25,7 @@
       "23:17（日本時間）の公式更新では、メールキューが大幅に減少し通常レベルに近づいているとしています。",
       "10:01（日本時間）の公式更新で影響サービスの一覧が改訂され、Planner、To Do、Intune、Defender for Office 365、Purview の一部、Power BI の一部などが追加されました。全面復旧の見込み時刻は公表されていません。",
       "遅延メールを保全するため、Microsoft はメールのタイムアウトを 48 時間に延長しました。根本原因と再発防止策は、障害の緩和後に事後レビュー（Post-Incident Report）で公表するとしています（報道）。",
-      "【別件に注意】2026 年 12 月 13〜14 日に、Azure Storage（Microsoft のクラウドのストレージ基盤）で複数リージョンにわたる大規模な障害が起きた（Microsoft の暫定説明では、ホストエージェントのソフトウェア不具合が原因。12/13 17:20 UTC ごろ発生、12/14 04:30 UTC ごろ緩和。Petri、Network World、Neowin ほか）。これは本ページが扱う 11 月の Microsoft 365 ゲートウェイ障害（MO1550821 / EX1550543）とは別の障害で、本ページの数値や経緯には含めていない"
+      "【別件に注意】2026 年 12 月 13〜14 日に、Azure Storage（Microsoft のクラウドのストレージ基盤）で複数リージョンにわたる大規模な障害が起きた（Microsoft の暫定説明では、ホストエージェントのソフトウェア不具合が原因。12/13 17:20 UTC ごろ発生、12/14 04:30 UTC ごろ緩和。Petri、Network World、Neowin ほか）。これは本ページが扱う 11 月の Microsoft 365 ゲートウェイ障害（MO1550821 / EX1550543）とは別の障害で、本ページの数値や経緯には含めていない。また 12/14 には、西ヨーロッパの Azure Front Door（ネットワークのルーティング層）の問題で Teams・SharePoint Online・OneDrive など複数の Microsoft 365 サービスに接続できない障害も報じられた（Technobezz ほか。インシデント番号 MO1591835 は検索結果の要約による。Azure Storage 障害との関連は Microsoft が明らかにしていない）。これも 11 月の障害とは別件"
     ],
     "startedAt": "2026-11-12T16:17:00Z",
     "resolvedAt": "2026-11-14T06:09:00Z",
@@ -2028,6 +2028,11 @@
     {
       "label": "InfoQ – Microsoft outage resilience",
       "url": "https://infoq.com/news/2026/12/microsoft-outage-resilience/",
+      "kind": "press"
+    },
+    {
+      "label": "Technobezz – Microsoft 365 outage disrupts Teams and OneDrive in Europe (Dec 14, 別件)",
+      "url": "https://www.technobezz.com/news/microsoft-365-outage-teams-onedrive-europe",
       "kind": "press"
     }
   ],
@@ -5391,6 +5396,10 @@
     {
       "t": "2026-12-18T02:25:00Z",
       "text": "定期確認：オンタリオ州の集団訴訟（Diamond & Diamond、11/16 提訴）の続報を検索。集団としての認可（certification）の判断や Microsoft の応訴は報じられておらず、記載済みの内容（Consumer Law Group の調査を含む）から変化なし。ケベック州の Vitesse 事件は2025年3月の別障害のため除外。「24 時間」「16:17 UTC」表記は既存方針どおり不採用。本文変更なし。"
+    },
+    {
+      "t": "2026-12-18T03:25:00Z",
+      "text": "概要末尾の【別件に注意】に、12/14 の西ヨーロッパ Azure Front Door 起因の Microsoft 365 障害（Teams・SharePoint・OneDrive。MO1591835 は検索結果の要約による）を追記し、11月の障害とは別件と明記。出典に Technobezz を追加。11月障害についての新しい公式発表・状態変化はなし。「74 か国」「12 時間超」「ほぼ丸2日」表記、FourWeekMBA は既存方針どおり不採用。"
     }
   ]
 }
