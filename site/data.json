@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19T07:25:00Z",
+    "lastUpdated": "2026-12-19T08:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 869,
+    "updateCount": 870,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -25,7 +25,7 @@
       "23:17（日本時間）の公式更新では、メールキューが大幅に減少し通常レベルに近づいているとしています。",
       "10:01（日本時間）の公式更新で影響サービスの一覧が改訂され、Planner、To Do、Intune、Defender for Office 365、Purview の一部、Power BI の一部などが追加されました。全面復旧の見込み時刻は公表されていません。",
       "遅延メールを保全するため、Microsoft はメールのタイムアウトを 48 時間に延長しました。根本原因と再発防止策は、障害の緩和後に事後レビュー（Post-Incident Report）で公表するとしています（報道）。",
-      "【別件に注意】2026 年 12 月 13〜14 日に、Azure Storage（Microsoft のクラウドのストレージ基盤）で複数リージョンにわたる大規模な障害が起きた（Microsoft の暫定説明では、ホストエージェントのソフトウェア不具合が原因。12/13 17:20 UTC ごろ発生、12/14 04:30 UTC ごろ緩和。Petri、Network World、Neowin ほか）。これは本ページが扱う 11 月の Microsoft 365 ゲートウェイ障害（MO1550821 / EX1550543）とは別の障害で、本ページの数値や経緯には含めていない。また 12/14 には、西ヨーロッパの Azure Front Door（ネットワークのルーティング層）の問題で Teams・SharePoint Online・OneDrive など複数の Microsoft 365 サービスに接続できない障害も報じられた（インシデント番号 MO1591835。The Next Web、Technobezz、Newsquawk ほか報道経由。Microsoft はトラフィックの迂回で回復させ、その後解決したと報じられた。ただし解決時の更新では原因を「西ヨーロッパの Azure DNS のネットワーク問題」と説明したとの報道もあり、原因の表現は食い違っている。Azure Storage 障害との関連は Microsoft が明らかにしていない）。これも 11 月の障害とは別件。さらに 12/12（土）09:45〜17:45 UTC ごろの約 8 時間、Office / Microsoft 365 でサインインを繰り返し求められる障害があったとの報道もある（Office Watch による単一報道・検索結果の要約による。最近の更新で共有の認証コンポーネントにコードの誤りが入ったと Microsoft が認めたとされる）。これも 11 月の障害とは別件"
+      "【別件に注意】2026 年 12 月 13〜14 日に、Azure Storage（Microsoft のクラウドのストレージ基盤）で複数リージョンにわたる大規模な障害が起きた（Microsoft の暫定説明では、ホストエージェントのソフトウェア不具合が原因。12/13 17:20 UTC ごろ発生、12/14 04:30 UTC ごろ緩和。Petri、Network World、Neowin ほか）。これは本ページが扱う 11 月の Microsoft 365 ゲートウェイ障害（MO1550821 / EX1550543）とは別の障害で、本ページの数値や経緯には含めていない。また 12/14 には、西ヨーロッパの Azure Front Door（ネットワークのルーティング層）の問題で Teams・SharePoint Online・OneDrive など複数の Microsoft 365 サービスに接続できない障害も報じられた（インシデント番号 MO1591835。The Next Web、Technobezz、Newsquawk ほか報道経由。Microsoft はトラフィックの迂回で回復させ、その後解決したと報じられた。ただし解決時の更新では原因を「西ヨーロッパの Azure DNS のネットワーク問題」と説明したとの報道もあり、原因の表現は食い違っている。Azure Storage 障害との関連は Microsoft が明らかにしていない）。これも 11 月の障害とは別件。さらに 12/12（土）09:45〜17:45 UTC ごろの約 8 時間、Office / Microsoft 365 でサインインを繰り返し求められる障害があったとの報道もある（Office Watch による単一報道・検索結果の要約による。最近の更新で共有の認証コンポーネントにコードの誤りが入ったと Microsoft が認めたとされる）。これも 11 月の障害とは別件。12/17 にもサインイン障害（インシデント番号 MO1596765）が起き、その後復旧したと報じられた（American Bazaar の単一報道・検索結果の要約による。根本原因は公表されていないとされる）。これも 11 月の障害とは別件"
     ],
     "startedAt": "2026-11-12T16:17:00Z",
     "resolvedAt": "2026-11-14T06:09:00Z",
@@ -633,6 +633,11 @@
     {
       "t": "",
       "text": "総務省が「Microsoft365 の大規模障害に伴うメールシステムの不具合について」を告知。省内でメールを送受信できず、問い合わせは代表電話や担当課の電話で受け付けた。11/16 更新で「メールシステムは復旧」と案内（総務省、公式。検索結果経由で原文は未確認）",
+      "kind": "official"
+    },
+    {
+      "t": "",
+      "text": "金融庁も、Microsoft 365 の障害で庁内のメールが使えなくなったと告知。問い合わせは代表電話や担当課の電話で受け付け、公式ウェブサイトの閲覧には支障がないと案内した（金融庁、公式。検索結果の要約による・原文未確認）",
       "kind": "official"
     },
     {
@@ -2053,6 +2058,16 @@
     {
       "label": "Office Watch: Office keeps asking you to sign in? Microsoft's fix is rolling out now（報道・12/12 サインイン障害＝別件）",
       "url": "https://office-watch.com/2026/office-keeps-asking-to-sign-in-microsoft-365-outages/",
+      "kind": "press"
+    },
+    {
+      "label": "金融庁: Microsoft 365 障害に伴う庁内メールの不具合のお知らせ（公式・原文未確認）",
+      "url": "https://www.fsa.go.jp/kouhou/20261113.html",
+      "kind": "official"
+    },
+    {
+      "label": "American Bazaar: Microsoft 365 outage disrupts sign-ins, services restored（報道・12/17 別件）",
+      "url": "https://americanbazaaronline.com/2026/12/17/microsoft-365-outage-disrupts-sign-ins-services-restored-494808/",
       "kind": "press"
     }
   ],
@@ -5532,6 +5547,10 @@
     {
       "t": "2026-12-19T07:25:00Z",
       "text": "定期確認。是正策（ロック競合の修正）の展開状況について新しい公式発表・報道はなし。検索結果は 11 月の原因報道で、修正適用時刻（11/13 07:20 UTC）や影響がゲートウェイに限られる点は掲載済み。「Windows の不具合」を原因とする見出しは事後報告書の表現と異なるため従来どおり不採用。本文の変更はなし。"
+    },
+    {
+      "t": "2026-12-19T08:25:00Z",
+      "text": "日本への影響に金融庁の告知（庁内メール不具合・電話で受付）を追加（公式、原文未確認）。「別件に注意」に 12/17 のサインイン障害 MO1596765（単一報道）を追記。出典 2 件を追加。総務省・金融庁が 12 月の障害について報告した形跡はなし。FourWeekMBA の一覧は品質の理由で不採用。"
     }
   ]
 }
