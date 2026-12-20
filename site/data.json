@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T13:25:00Z",
+    "lastUpdated": "2026-12-20T14:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 899,
+    "updateCount": 900,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5683,6 +5683,10 @@
     {
       "t": "2026-12-20T13:25:00Z",
       "text": "定期確認（12/20 22:25 JST）：MO1550821/EX1550543 に関する 12 月の新しい公式発表・追加の事後報告書は見つからず。SLA クレジット（12 月末の申請期限）、カナダの集団訴訟（未認可）、PIR 報道（BleepingComputer、Constellation Research、Channel Dive、neoteo など）はいずれも掲載済み。「36 時間超」の記述、規制当局の動きを示さない ChannelNews（ACCC）の見出し、Paubox は採らない。本文の変更なし。"
+    },
+    {
+      "t": "2026-12-20T14:25:00Z",
+      "text": "定期確認（12/20 23:25 JST）：MO1550821/EX1550543 に関する新しい公式発表・状態変化・追加の事後報告書は見つからず。12/12〜13 の別件 EX1589662（isdown 709764/710266、smtpedia）は【別件に注意】に掲載済み。12/14〜20 の新たな Exchange Online インシデントは検索で見つからない。本文の変更なし。"
     }
   ]
 }
