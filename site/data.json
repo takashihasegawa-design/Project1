@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T11:25:00Z",
+    "lastUpdated": "2026-12-22T12:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 946,
+    "updateCount": 947,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -5887,6 +5887,10 @@
     {
       "t": "2026-12-22T11:25:00Z",
       "text": "定期確認（12/22 20:25 JST）：医療（NHS）への影響の観点で確認。MO1550821/EX1550543 に関する新しい公式発表はなく、NHS England の正式な事後報告も見つからない。openDemocracy（ほぼすべての NHS トラストでメール障害）と GMB 労組の指摘は掲載済み。次の 3 件は採らない。① Emis Web（GP 用システム）の停止を報じた Computer Weekly の記事：2024 年 7 月の CrowdStrike 障害のときの記事とみられる。② 全国薬局協会の処方遅延の警告：同じく 2024 年の件の可能性が高い。③ Guy's and St Thomas' の告知：日付が確認できない。『74 か国』、FourWeekMBA、streamlinefeed、informedclearly も、これまでどおり採らない。本文の変更なし。"
+    },
+    {
+      "t": "2026-12-22T12:25:00Z",
+      "text": "定期確認（12/22 21:25 JST）：Teams のフェイルオーバーとゲートウェイの再発防止策が完了したかという観点で確認。MO1550821/EX1550543 に関する新しい公式発表はなく、再発防止策の完了報告も見つからない。検索に出た TechTarget（監視・復旧体制の見直し）、Expert Insights、Neoteo（最終版の事後報告書）、UC Today、NewsBytes（ゲートウェイの 80% 超が応答停止）は掲載済み。Computerworld の記事（?p=4249364）は、要約に掲載済みの範囲を超える内容がないため加えない。2026 年 1 月の EMEA での Teams フェイルオーバーは別件。本文の変更なし。"
     }
   ]
 }
