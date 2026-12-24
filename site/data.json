@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T01:25:00Z",
+    "lastUpdated": "2026-12-24T02:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 984,
+    "updateCount": 985,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -6114,6 +6114,10 @@
     {
       "t": "2026-12-24T01:25:00Z",
       "text": "定期確認（12/24 10:25 JST）：航空会社・空港への影響の観点で確認。MO1550821/EX1550543 に関する新しい公式発表はなく、今回の障害で搭乗手続きが止まったなどの報道も見つからない。インドの航空会社のメール障害は掲載済み。採らないもの：2024 年 7 月の CrowdStrike による障害（IndiGo・SpiceJet などの手作業での搭乗手続き、米国の運航停止）、2025 年 10 月の Azure の障害（Alaska Airlines）。いずれも別件。本文の変更なし。"
+    },
+    {
+      "t": "2026-12-24T02:25:00Z",
+      "text": "定期確認（12/24 11:25 JST）：MSP（IT 運用代行業者）向けの教訓や、Gartner・Forrester など調査会社の分析の観点で確認。MO1550821/EX1550543 に関する新しい公式発表はなく、Gartner・Forrester の分析も見つからない。Office365ITPros、ラマンナ氏の『連鎖的な障害と thundering herd』の発言、ChannelInsider、UC Today、GovTech、Inc. は掲載済み。ManageEngine・N-able（ベンダーのブログ）、IAPP のレジリエンス計画の呼びかけ（WindowsForum 経由）は解説で新しい事実がないため加えない。Medium の記事（2026 年 1 月の件の再構成）と LinkedIn は採らない。本文の変更なし。"
     }
   ]
 }
