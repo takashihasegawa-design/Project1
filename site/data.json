@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26T07:25:00Z",
+    "lastUpdated": "2026-12-26T08:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1038,
+    "updateCount": 1039,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -6455,6 +6455,10 @@
     {
       "t": "2026-12-26T07:25:00Z",
       "text": "定期確認（12/26 16:25 JST）：ポーランド・オーストリア・スイスの行政機関の観点で確認。MO1550821/EX1550543 に関する新しい公式発表はなく、3 か国の行政機関への影響を伝える報道も見つからない。Brussels Signal・Mezha（ウクライナ）・ITPro の記事は掲載済みで、新しい事実はない。採らないもの：12/17 の欧州のサインイン障害（isdown.app。12/17 の件は別件として掲載済み）、MO1160527 と Computerworld の記事（いずれも以前の別件）、『74 か国』、FourWeekMBA・Crypto Briefing・Forklog（質の低い情報源）。本文の変更なし。"
+    },
+    {
+      "t": "2026-12-26T08:25:00Z",
+      "text": "定期確認（12/26 17:25 JST）：保険の請求と損害額の見積もりの観点で確認。MO1550821/EX1550543 に関する新しい公式発表はなく、12 月に出た新しい損害額の見積もりも見つからない。CyberCube（1 億ドル未満が最も可能性が高い）、Morningstar DBRS（3〜5 億ドル）、Acrisure（7 億ドル）、Marsh Re（影響は小さい）の見積もりと、待機期間や悪意ある攻撃に限る補償条件の論点は掲載済み。Global Finance・Business Insurance・Insurance Journal・Claims Journal・Carrier Management の記事には新しい事実がなく、加えない。『合計約 38 時間』は全面復旧の発表までの時間で、障害の長さ（23 時間 50 分）ではない点に注意。本文の変更なし。"
     }
   ]
 }
