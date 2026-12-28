@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T16:25:00Z",
+    "lastUpdated": "2026-12-28T17:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1095,
+    "updateCount": 1096,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -6824,6 +6824,10 @@
     {
       "t": "2026-12-28T16:25:00Z",
       "text": "定期確認（12/29 1:25 JST）：前回保留した③Health NZ の Healthline の呼びかけの出典を確認。MO1550821/EX1550543 に関する新しい公式発表はない。Healthline の呼びかけの出典は見つからないため、本文に加えず、追跡も打ち切る。代わりに、前回出典とした ODT 掲載の RNZ の記事（今回の障害についての記事と確認済み）にある、Health NZ が『患者向けのサービスへの影響はこれまでのところ最小限』と説明したことを、ニュージーランドの項目に追記した（検索結果の要約による）。採らないもの：Health NZ の 2026 年 1 月の病院の IT 障害（RNZ・1News・NZ Herald・Newstalk ZB・Scoop・HiNZ。Microsoft とは無関係の別件）、2025 年 10 月の Azure の障害、2024 年 7 月の CrowdStrike の件、2026 年 2 月の Medimap への不正アクセス（いずれも別件）。"
+    },
+    {
+      "t": "2026-12-28T17:25:00Z",
+      "text": "定期確認（12/29 2:25 JST）：事後報告書（PIR）の再発防止策の 12 月の進み具合を確認。MO1550821/EX1550543 に関する新しい公式発表はなく、13 項目の対策の進み具合についての報告も見つからない。【訂正】12/28 17:25 JST の確認で、eSecurity Planet（日本語版）の『Windows の欠陥』という説明を『事後報告書と合わない』として採らなかったが、この判断は誤りだった。暫定 PIR は、不具合がゲートウェイ サーバー上の Windows の接続処理プロセスにあったとしており、本文の原因の項目もこれを『ゲートウェイ サーバー専用の Windows の修正』として説明済み。eSecurity Planet の記事は内容が掲載済みの範囲と重なるため、加えない扱いは変えない。Expert Insights・The Register・Office 365 for IT Pros・Windows Report・BleepingComputer・NeoTeo・GadgetReview の記事は掲載済みの範囲と重なる。採らないもの：Google グループの古いインシデント番号（EX1321282・EX1256020）、Computerworld・BleepingComputer・ITPro の古い Exchange の障害の記事（いずれも別件）、wccftech と digg（集約や二次的な記事）。本文の変更なし。"
     }
   ]
 }
