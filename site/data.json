@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T19:25:00Z",
+    "lastUpdated": "2026-12-28T20:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1098,
+    "updateCount": 1099,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -6836,6 +6836,10 @@
     {
       "t": "2026-12-28T19:25:00Z",
       "text": "定期確認（12/29 4:25 JST）：中南米（ブラジル・メキシコ）の公的機関への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はなく、両国の公的機関への影響を伝える報道も見つからない。CNET の国名（米国・カナダ・ブラジル・コロンビア・メキシコ・日本）と Malwarebytes の記事は本文に掲載済み（本文を検索して確認）。採らないもの：『74 か国』『ネットワーク容量の増強が原因』（初期の記事や誤り）、cybersecuritynews の中南米向けの注意（日付が確かめられない）、The Register の 1/23 の記事（別件）、Crypto Briefing・latintimes・merca20・cyberpress・xenospectrum・ZeroHedge・cioafrica（質の低い情報源や集約サイト）。本文の変更なし。"
+    },
+    {
+      "t": "2026-12-28T20:25:00Z",
+      "text": "定期確認（12/29 5:25 JST）：インドの政府機関（NIC）・銀行・企業への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。EIIRTrend によるインドの IT サービス業界の損失の推計（約 2 億ドル）、航空会社のメール障害、PCQuest・Open の記事は本文に掲載済み（本文を検索して確認）。NIC や政府機関、特定の銀行が影響を受けたという報道は見つからない。採らないもの：Inc42 が挙げる Infosys・Wipro・SBI などの名前（Microsoft 365 の利用企業の例で、影響を受けた企業の一覧ではない）、『74 か国』『ネットワーク容量の増強が原因』『10 時間』『11 時間』（初期の記事や誤り）、SCMP のインドの 3,900 件（別の古い障害）、Outlook Business のインドの空港の記事（2024 年 7 月の CrowdStrike の件）、barristery.in・latintimes・equentis（質の低い情報源）。本文の変更なし。"
     }
   ]
 }
