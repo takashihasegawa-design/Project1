@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T22:25:00Z",
+    "lastUpdated": "2026-12-29T23:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1125,
+    "updateCount": 1126,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -7019,6 +7019,10 @@
     {
       "t": "2026-12-29T22:25:00Z",
       "text": "定期確認（12/30 7:25 JST）：前回保留にした Jefferies の 12/14 付の見方の出典を探した。MO1550821/EX1550543 に関する新しい公式発表はない。Jefferies が Microsoft の IR 責任者との会話を伝えた記事は今回も見つからず、検索で出てきた Jefferies の記事は以前の格下げ（障害とは無関係）だけだったため、保留を続ける。アルトフ氏の発言が UBS の技術・AI カンファレンスでのものであることと、10 月の見通し（為替一定で約 19%）、低めの見積もりで 2 億ドル超という数字は掲載済み（本文を検索して確認）。採らないもの：12/13〜14 の Azure Storage の障害（別件。本文で別件として注記済み）、FourWeekMBA の『2 度目の大規模障害は 1 時間の目標の 11 倍』（別件の障害との比較で、質の低い情報源）、10 月の Azure の障害（Neowin・Digital Trends・ITPro・beinsure。別件）、Medium の分析記事・techjacksolutions・rallies.ai・simianx（個人ブログや集約サイト）。本文の変更なし。"
+    },
+    {
+      "t": "2026-12-29T23:25:00Z",
+      "text": "定期確認（12/30 8:25 JST）：12/29〜30 の新しい障害や MO1550821/EX1550543 の状態変化を確認。新しい公式発表はなく、12/29〜30 に Microsoft 365 や Exchange Online の障害が起きたという報道も見つからない。検索で出てきた 11/12〜13 の記事（16:17 UTC の開始、Exchange Online に依存する 19 のサービスへの影響）は掲載済み。採らないもの：1/22・3/16・8/31 の障害（9to5Mac・Neowin・BleepingComputer・pureinfotech など。いずれも別件）、広島大学の 2025 年 7 月の状況ページ（別件）、Proton・UptimeRobot・hollywoodlife（質の低い情報源）。本文の変更なし。"
     }
   ]
 }
