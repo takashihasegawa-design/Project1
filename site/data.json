@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T10:25:00Z",
+    "lastUpdated": "2027-01-01T11:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1185,
+    "updateCount": 1186,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -7369,6 +7369,10 @@
     {
       "t": "2027-01-01T10:25:00Z",
       "text": "定期確認（1/1 19:25 JST）：イタリア・スペイン・ポルトガルの行政機関（州・市町村）への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：Il Foglio・Il Sole 24 Ore・Malwarebytes の報道、イタリアの Downdetector の約 1,000 件の報告、『イタリアとスペインで公的機関が受けた影響を示す公式発表は見つかっていない』という記述。今回も行政機関の具体的な影響や AgID（イタリアのデジタル庁）の発表は見つからない。採らないもの：『ネットワークの構成変更が原因』（途中の説明で、事後報告書と合わない）、『12 時間超』、『11/14 時点でもまだ劣化』（インシデントは 11/14 04:15 UTC に閉じられた）、ItaliaOggi・La Voce di New York（一般的な障害の報道）、pasqualepillitteri・meteoraweb・spaziocrypto・getmailbird・latintimes（個人サイトや質の低い情報源）、The Register 2026/1/23・Computerworld 4020870・TechRepublic（別件）。本文の変更なし。"
+    },
+    {
+      "t": "2027-01-01T11:25:00Z",
+      "text": "定期確認（1/1 20:25 JST）：中東欧（ポーランド・チェコ・ハンガリー・ルーマニア・スロバキア）の行政機関への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：ポーランドとチェコの項目、ウクライナ（mezha）、Brussels Signal、Microsoft が障害を認めた 11/12 17:54 UTC。ハンガリー・ルーマニア・スロバキアの行政機関の具体的な影響、CERT Polska の発表は見つからない（スロバキアの financnykompas は一般的な障害の報道）。採らないもの：『11/12〜14 の障害』（影響の期間は事後報告書の 11/12 16:20〜11/13 16:10 UTC）、『74 か国』、『根本原因は未公表』（古い記述）、Downdetector の 13 万 8,000 件（掲載済みの数字と数え方が違う）、Computerworld 3697132（以前の別件）、Crypto Briefing・cybersecuritynews・forklog・informedclearly（質の低い情報源か二次情報）、purepc・Malwarebytes のポーランド語版（一般的な障害の報道で、掲載済みの英語版と同じ内容）。GadgetReview の『刑事裁判の停止・決算説明会の中止・情報機関への影響』は、本文の各項目と重なる。本文の変更なし。"
     }
   ]
 }
