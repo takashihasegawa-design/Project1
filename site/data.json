@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T06:25:00Z",
+    "lastUpdated": "2027-01-01T07:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1181,
+    "updateCount": 1182,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -7343,6 +7343,10 @@
     {
       "t": "2027-01-01T06:25:00Z",
       "text": "定期確認（1/1 15:25 JST）：インドの IT サービス企業（Infosys・TCS・Wipro）とその顧客への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：Infosys と Cognizant での支障、インドの IT サービス業界の損失を約 2 億ドルとする推計（kotakneo）、Equitas Small Finance Bank、エア・インディアと IndiGo の告知、Inc42。TCS と Wipro の業務に支障が出たことを確かめた報道は見つからない。採らないもの：TCS と Infosys の株価の下落（記事自身が障害との関係を否定）、『74 か国』、『11/14 まで続いた』（事後報告書と合わない）、digit.in の『AI への外注で数十億ドルの損失』（裏付けがない）、organiser・equentis・univest・moneylife（二次情報）、YourStory（一般的な解説）。本文の変更なし。"
+    },
+    {
+      "t": "2027-01-01T07:25:00Z",
+      "text": "定期確認（1/1 16:25 JST）：2027 年に向けたアナリストの見方と、企業がメールを複数の手段に分ける動きを確認。MO1550821/EX1550543 に関する新しい公式発表はなく、Microsoft が 2027 年に向けて Exchange の回復力の計画を出したという情報もない。掲載済み（本文を検索して確認）：Gartner の 11/13 付の速報『First Take』、Forrester のブログ（ベンダーの集中リスク。メールなどの分野ごとに分散を検討し、アプリごとの分散は現実的でないとする）、CIO Dive、InfoWorld 4249394、Khaleej Times、Intelligent CIO。【訂正】12/31 16:25 JST の記録で『Gartner や Forrester の分析も見つからない』と書いたのは誤りで、両社の見方は『アナリストの見方』の項目にすでに載っている（その回の検索で見つからなかっただけ）。採らないもの：CTO Magazine の『2027 年には回復力が経営の優先課題になる』（論評で、根拠のある予測ではない）、Computerworld 4248396 の『代わりの連絡手段への投資が増える』（推測）、Inc. の『36 分後』（今回の障害との関係を確かめられない）、Computerworld 4020870・ITPro の Azure の記事（別件）、Medium・LinkedIn・sphericalinsights（個人の投稿か二次情報）。本文の変更なし。"
     }
   ]
 }
