@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T00:25:00Z",
+    "lastUpdated": "2027-01-01T01:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1175,
+    "updateCount": 1176,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -2607,6 +2607,11 @@
       "label": "Microsoft Learn：Service health and continuity（四半期ごとの稼働率の表、公式）",
       "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/service-health-and-continuity",
       "kind": "official"
+    },
+    {
+      "label": "ケータイ Watch：「Microsoft 365」で13日未明から大規模障害、OutlookやTeamsなど全世界で利用しづらく（報道）",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2156194.html",
+      "kind": "press"
     }
   ],
   "changelog": [
@@ -7309,6 +7314,10 @@
     {
       "t": "2027-01-01T00:25:00Z",
       "text": "定期確認（1/1 9:25 JST）：元日（UTC でも 1/1）に新しい障害が起きていないか、MO1550821/EX1550543 の状態が変わっていないかを確認。新しい公式発表も、新しい障害の報道も見つからない（検索の索引が遅れている可能性はある）。検索で出てきたのは 2026/1/21〜22 の北米の障害の報道ばかり（The Register・Neowin・TechRepublic・Fox・IBTimes・Windows Report・BU・マギル大学・UWM。いずれも別件）。本文の変更なし。"
+    },
+    {
+      "t": "2027-01-01T01:25:00Z",
+      "text": "定期確認（1/1 10:25 JST）：日本語の年末の振り返り記事を確認。年末のまとめ記事は見つからない。MO1550821/EX1550543 に関する新しい公式発表はない。11/13 の障害の報道のうち、ケータイ Watch の『「Microsoft 365」で13日未明から大規模障害』を出典に追加した（中身は本文に掲載済み）。掲載済み：窓の杜 2156753、PC Watch 2157036、暫定版の事後報告書（11/16 公開。本文では 11/15 付）。引き続き保留：ASCII 4368320（中身を確かめられない）、Newsweek 日本版 339973（今回の障害の記事かどうか確かめられない）。採らないもの：『正式な最終報告は未確認』（最終版の事後報告書は 11/20 付で掲載済み）、ケータイ Watch 2080316 と jbc-ltd（1 月の別件）、liputan6（二次的なまとめ）。"
     }
   ]
 }
