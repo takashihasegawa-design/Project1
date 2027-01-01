@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T09:25:00Z",
+    "lastUpdated": "2027-01-01T10:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1184,
+    "updateCount": 1185,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -7365,6 +7365,10 @@
     {
       "t": "2027-01-01T09:25:00Z",
       "text": "定期確認（1/1 18:25 JST）：中東（UAE・サウジアラビア・カタール）の政府や銀行への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：UAE の企業が急ぎの取引で WhatsApp に切り替えたこと（Khaleej Times）、Gulf News の報道。サウジアラビアやカタールの政府機関・銀行、UAE の銀行への具体的な影響は見つからない。カタールの報道（Qatar Living による QNA 通信の転載）は、世界的な障害の一般的な報道だけ。採らないもの：Khaleej Times の『10 時間』と『11/2 開始』（誤り）、『以前のネットワーク容量の増強』（途中の説明で、事後報告書と合わない）、Arab News Japan の 12/10 の記事と Khaleej Times の Azure の記事（別件の可能性）、latintimes（質の低い情報源）。Gulf Business の Claude への影響の記事は、1/1 17:25 に更新した AI コネクタの項目と同じ内容。本文の変更なし。"
+    },
+    {
+      "t": "2027-01-01T10:25:00Z",
+      "text": "定期確認（1/1 19:25 JST）：イタリア・スペイン・ポルトガルの行政機関（州・市町村）への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：Il Foglio・Il Sole 24 Ore・Malwarebytes の報道、イタリアの Downdetector の約 1,000 件の報告、『イタリアとスペインで公的機関が受けた影響を示す公式発表は見つかっていない』という記述。今回も行政機関の具体的な影響や AgID（イタリアのデジタル庁）の発表は見つからない。採らないもの：『ネットワークの構成変更が原因』（途中の説明で、事後報告書と合わない）、『12 時間超』、『11/14 時点でもまだ劣化』（インシデントは 11/14 04:15 UTC に閉じられた）、ItaliaOggi・La Voce di New York（一般的な障害の報道）、pasqualepillitteri・meteoraweb・spaziocrypto・getmailbird・latintimes（個人サイトや質の低い情報源）、The Register 2026/1/23・Computerworld 4020870・TechRepublic（別件）。本文の変更なし。"
     }
   ]
 }
