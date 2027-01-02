@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T23:25:00Z",
+    "lastUpdated": "2027-01-02T00:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1198,
+    "updateCount": 1199,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -7431,6 +7431,10 @@
     {
       "t": "2027-01-01T23:25:00Z",
       "text": "定期確認（1/2 8:25 JST）：韓国・台湾・香港への影響を確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：韓国の企業で Outlook のメール送信が遅れ、Copilot が使えなくなったこと（Korea Times・SBS）、台湾の金融機関の支障（レポ取引の中止を含む）、香港の影響（Dimsum Daily）、Workhorse Group の決算発表の延期、The Jakarta Post。採らないもの：『以前のネットワーク容量の増強が原因』（途中の説明で、事後報告書と合わない）、『12 時間超』『11/14 朝まで影響』、『2026 年の 2 度目の大規模障害』（2026 年には 1 月・8 月などの障害もあり、数え方が合わない）、『10 月の Azure の障害』（別件）、MO1180261（別件）、forklog・xenospectrum・latintimes・journalarta・channeliam（質の低い情報源か二次情報）。本文の変更なし。"
+    },
+    {
+      "t": "2027-01-02T00:25:00Z",
+      "text": "定期確認（1/2 9:25 JST）：2026 年の大規模障害の振り返りの記事を、もう一度確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：Ookla の年間のまとめ（報告が最も多かった日に約 395 万件）、Open Magazine、Anadolu の年末の記事。採らないもの：WindowsForum 459114 の『Microsoft 自身のセキュリティスキャン（12/13 開始）が潜在的な不具合を引き起こした』（12 月の別のインシデントの記述で、今回の障害の事後報告書とは違う）、Tom's Guide の『2026 年に 23 のサービス・企業で 45 件の障害』と『障害の件数は 7,259 件で 12.7% 減少』（年間の集計で、今回の障害についての新しい事実はない）、『1 か月後の Azure の障害で IndiGo が数百便を欠航』（別件）、American Banker の銀行の委託先の障害のまとめ・ThousandEyes の 2026 年のリスクの記事・CIO.com と Network World の 2025 年の障害のまとめ（別件か別の年）、Digital Terminal・YourStory・collegesimplified・Sunday Guardian（二次的なまとめ記事）。365Fanatic の最終報告書の記事はタイトルしか出ず、内容を確かめられない。本文の変更なし。"
     }
   ]
 }
