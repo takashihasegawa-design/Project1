@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-02T00:25:00Z",
+    "lastUpdated": "2027-01-02T01:25:00Z",
     "updateIntervalMinutes": 60,
-    "updateCount": 1199,
+    "updateCount": 1200,
     "researchNote": "公式情報（Microsoft 365 Status の X 投稿、サービス正常性インシデント MO1550821 / EX1550543）を一次情報とし、報道は「報道」と明記して補足に使っています。X 投稿の時刻は投稿 ID から算出した値です。"
   },
   "status": {
@@ -7435,6 +7435,10 @@
     {
       "t": "2027-01-02T00:25:00Z",
       "text": "定期確認（1/2 9:25 JST）：2026 年の大規模障害の振り返りの記事を、もう一度確認。MO1550821/EX1550543 に関する新しい公式発表はない。掲載済み（本文を検索して確認）：Ookla の年間のまとめ（報告が最も多かった日に約 395 万件）、Open Magazine、Anadolu の年末の記事。採らないもの：WindowsForum 459114 の『Microsoft 自身のセキュリティスキャン（12/13 開始）が潜在的な不具合を引き起こした』（12 月の別のインシデントの記述で、今回の障害の事後報告書とは違う）、Tom's Guide の『2026 年に 23 のサービス・企業で 45 件の障害』と『障害の件数は 7,259 件で 12.7% 減少』（年間の集計で、今回の障害についての新しい事実はない）、『1 か月後の Azure の障害で IndiGo が数百便を欠航』（別件）、American Banker の銀行の委託先の障害のまとめ・ThousandEyes の 2026 年のリスクの記事・CIO.com と Network World の 2025 年の障害のまとめ（別件か別の年）、Digital Terminal・YourStory・collegesimplified・Sunday Guardian（二次的なまとめ記事）。365Fanatic の最終報告書の記事はタイトルしか出ず、内容を確かめられない。本文の変更なし。"
+    },
+    {
+      "t": "2027-01-02T01:25:00Z",
+      "text": "定期確認（1/2 10:25 JST）：前回出てきた 365Fanatic の最終報告書の記事を探した。MO1550821/EX1550543 に関する新しい公式発表はない。365Fanatic のページは今回も検索に出ず、内容を確かめられない（TechPowerUp が暫定報告書の出典として 365Fanatic を挙げていたことだけ分かった）。掲載済み（本文を検索して確認）：最終事後報告書（11/20）の内容、影響の期間（11/12 16:20〜11/13 16:10 UTC）、3 つの要因、滞留した法人向けメールは配信され、個人向けメールの一部は期限切れになったこと（neoteo）、Windows Report・BleepingComputer・ITPro・next.ink の PDF。採らないもの：FourWeekMBA の『36 時間の障害』、Crypto Briefing・latintimes・theworlddata（質の低い情報源）、Computerworld 4248590・Digital Trends（障害中や直後の報道で、新しい事実はない）。wccftech・TechPowerUp は掲載済みの事後報告書の内容を伝えるだけ。本文の変更なし。"
     }
   ]
 }
